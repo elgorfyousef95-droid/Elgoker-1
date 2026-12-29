@@ -110,12 +110,12 @@ const extra=[
 extra.forEach(x=>add(...x));
 
 for(let n=1;n<=100;n++){
- const answer=n*5;
+ const answer=(n+2)*5;
  const a=opts(answer,n+211);
  add('اشترى متجر '+(n+2)+' صناديق، في كل صندوق 5 كرات. كم كرة لديه؟',a,a.indexOf(String(answer)),'اضرب عدد الصناديق في عدد الكرات داخل كل صندوق.');
 }
 
-window.PUZZLES=P.slice(0,700).map((p,i)=>({...p,id:i+1,
+window.PUZZLES=P.slice(0,800).map((p,i)=>({...p,id:i+1,
  explanation:p.e||('الإجابة الصحيحة هي «'+p.a[p.c]+'». '+(p.h||'راجع العلاقة بين المعطيات والاختيارات.')),
  hint:p.h||'اقرأ السؤال مرة أخرى وركّز على الكلمة المفتاحية.'
 }));
