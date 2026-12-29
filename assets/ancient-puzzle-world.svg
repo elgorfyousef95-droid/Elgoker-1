@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#10182f"/><stop offset=".52" stop-color="#173a52"/><stop offset="1" stop-color="#071322"/></linearGradient>
+ <radialGradient id="moon"><stop stop-color="#fff5c9"/><stop offset=".55" stop-color="#e9c77d"/><stop offset="1" stop-color="#9b6a39"/></radialGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#fff0b5"/><stop offset=".45" stop-color="#d7a34e"/><stop offset="1" stop-color="#81502b"/></linearGradient>
+ <linearGradient id="stone" x2="0" y2="1"><stop stop-color="#31566b"/><stop offset="1" stop-color="#10263b"/></linearGradient>
+ <linearGradient id="book" x2="1" y2="1"><stop stop-color="#d8b66e"/><stop offset="1" stop-color="#73502f"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="24"/></filter>
+ <pattern id="stars" width="130" height="110" patternUnits="userSpaceOnUse"><circle cx="13" cy="19" r="2" fill="#ffe8aa" opacity=".8"/><circle cx="78" cy="62" r="1.5" fill="#d8e8ec" opacity=".65"/><path d="M110 12v9m-4.5-4.5h9" stroke="#f5d995" stroke-width="1.5" opacity=".65"/></pattern>
+</defs>
+<rect width="1600" height="1100" fill="url(#sky)"/><rect width="1600" height="1100" fill="url(#stars)"/>
+<circle cx="1190" cy="220" r="165" fill="#f2d18a" opacity=".12" filter="url(#glow)"/><circle cx="1190" cy="220" r="104" fill="url(#moon)"/>
+<g fill="#f7d990" opacity=".8"><path d="m1050 110 10 27 27 10-27 10-10 27-10-27-27-10 27-10z"/><path d="m1360 340 7 18 18 7-18 7-7 18-7-18-18-7 18-7z"/><path d="m900 290 6 15 15 6-15 6-6 15-6-15-15-6 15-6z"/></g>
+<!-- distant mountains and castle -->
+<path d="M0 670 210 490 360 625 560 420 770 640 960 450 1170 620 1370 470 1600 660V1100H0Z" fill="#10283c"/>
+<g fill="url(#stone)" stroke="#b88e55" stroke-width="5">
+<path d="M1000 650V430h95V650ZM1095 650V350h120V650ZM1215 650V420h100V650ZM1315 650V320h115V650ZM1430 650V445h90V650Z"/>
+<path d="M985 440 1048 365 1110 440ZM1080 360 1155 270 1230 360ZM1200 430 1265 355 1330 430ZM1298 330 1372 240 1445 330ZM1415 455 1475 385 1535 455Z"/>
+<path d="M1135 650V520a40 40 0 0 1 80 0v130ZM1350 650V500a43 43 0 0 1 86 0v150Z" fill="#091629"/>
+</g>
+<g stroke="#e3bd72" stroke-width="5" fill="none" opacity=".85"><path d="M1045 460v-85m-18 30h36M1155 380v-95m-20 32h40M1370 355v-95m-20 30h40M1475 485v-75m-18 25h36"/></g>
+<!-- foreground library arches -->
+<path d="M80 1100V430Q80 150 370 150T660 430V1100Z" fill="#091526" stroke="url(#gold)" stroke-width="18"/>
+<path d="M120 1100V450Q120 205 370 205T620 450V1100Z" fill="#122a3c" stroke="#89643e" stroke-width="5"/>
+<path d="M145 1100V470Q145 235 370 235T595 470V1100" fill="none" stroke="#e4c27e" stroke-width="3" opacity=".7"/>
+<!-- shelves -->
+<g stroke="#c59b59" stroke-width="8" fill="#182b3d"><path d="M155 510H585M145 690H595M130 875H610"/></g>
+<g stroke="#e0bd7b" stroke-width="3">
+<path d="M180 420v82m38-100v100m42-115v115m44-120v120m44-115v115m45-110v110m45-95v95m42-80v80" />
+<path d="M170 600v83m38-100v100m42-90v90m44-110v110m44-100v100m45-90v90m45-115v115m42-95v95"/>
+<path d="M155 780v90m40-110v110m44-90v90m44-120v120m44-100v100m45-115v115m45-90v90m42-105v105"/>
+</g>
+<!-- floating glowing puzzle cube -->
+<g transform="translate(820 500)" filter="url(#glow)" opacity=".38"><circle r="150" fill="#e4b95e"/></g>
+<g transform="translate(820 500)" stroke="#f7df9d" stroke-width="8" stroke-linejoin="round"><path d="m0-115 105 60v120L0 125-105 65V-55Z" fill="#b27b3b"/><path d="M0-115V5l105 60M0 5-105 65M0 5v120" fill="none"/><path d="m-105-55 105-60 105 60-105 60Z" fill="#e1b85f"/><path d="m-50-26 50-28 50 28v56L0 58-50 30Z" fill="#18364a" stroke="#f9e2a7" stroke-width="5"/></g>
+<!-- open ancient book foreground -->
+<g transform="translate(800 850)" stroke="#e6c77f" stroke-width="6" stroke-linejoin="round"><path d="M-310 0Q-170-65 0 10Q170-65 310 0L290 180Q140 120 0 190Q-140 120-290 180Z" fill="#18334a"/><path d="M0 10V190" stroke="#f5dda2" stroke-width="8"/><path d="M-255 38q100-38 210 5m-205 35q100-38 205 5m-200 35q90-30 190 5M255 38Q155 0 45 43m205 35Q150 40 45 83m200 35Q155 88 55 123" fill="none" stroke="#d8b66e" stroke-width="4" opacity=".75"/></g>
+<!-- dust / sparkles -->
+<g fill="#ffe7a4"><circle cx="700" cy="280" r="4"/><circle cx="940" cy="360" r="3"/><circle cx="740" cy="720" r="3"/><circle cx="1020" cy="760" r="5"/><circle cx="600" cy="350" r="3"/><circle cx="1510" cy="180" r="3"/></g>
+<path d="M0 1000Q400 900 800 1010T1600 980V1100H0Z" fill="#07111f" opacity=".65"/>
+</svg>
