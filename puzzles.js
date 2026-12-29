@@ -115,9 +115,21 @@ for(let n=1;n<=100;n++){
  add('اشترى متجر '+(n+2)+' صناديق، في كل صندوق 5 كرات. كم كرة لديه؟',a,a.indexOf(String(answer)),'اضرب عدد الصناديق في عدد الكرات داخل كل صندوق.');
 }
 
-window.PUZZLES=P.slice(0,800).map((p,i)=>({...p,id:i+1,
- explanation:p.e||('الإجابة الصحيحة هي «'+p.a[p.c]+'». '+(p.h||'راجع العلاقة بين المعطيات والاختيارات.')),
- hint:p.h||'اقرأ السؤال مرة أخرى وركّز على الكلمة المفتاحية.'
-}));
+// Validate each record, then shuffle choices with a stable per-question seed so
+// the correct answer is not always displayed under the first Arabic letter.
+function seededShuffle(items, seed){
+ const out=items.slice(); let x=(seed*9301+49297)%233280;
+ for(let i=out.length-1;i>0;i--){x=(x*9301+49297)%233280;const j=Math.floor((x/233280)*(i+1));[out[i],out[j]]=[out[j],out[i]];}
+ return out;
+}
+window.PUZZLES=P.slice(0,800).map((p,i)=>{
+ const valid=Array.isArray(p.a)&&p.a.length===4&&Number.isInteger(p.c)&&p.c>=0&&p.c<4;
+ if(!valid) return null;
+ const correct=p.a[p.c];
+ const answers=seededShuffle(p.a,i+73);
+ return {...p,id:i+1,a:answers,c:answers.indexOf(correct),
+  explanation:p.e||('الإجابة الصحيحة هي «'+correct+'». '+(p.h||'راجع العلاقة بين المعطيات والاختيارات.')),
+  hint:p.h||'اقرأ السؤال مرة أخرى وركّز على الكلمة المفتاحية.'};
+}).filter(Boolean);
 
 })();
