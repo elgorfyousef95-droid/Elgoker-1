@@ -1,13 +1,13 @@
 {
-  "name": "الأميرة | مملكة المعرفة",
-  "short_name": "الأميرة",
+  "name": "ألغاز | تحدي العقل",
+  "short_name": "ألغاز",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#071421",
+  "background_color": "#071321",
   "theme_color": "#0b1b2d",
-  "description": "لعبة مسابقات عربية متكاملة تعمل دون إنترنت وتحفظ تقدمك على جهازك",
+  "description": "لعبة ألغاز عربية تعمل دون إنترنت وتحفظ تقدمك على جهازك",
   "icons": [
     {
       "src": "icon.svg",
