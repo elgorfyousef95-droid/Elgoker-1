@@ -14,7 +14,7 @@ self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=
 self.addEventListener('fetch',event=>{
  if(event.request.method!=='GET')return;
  const url=new URL(event.request.url);
- const isApprovedImage=url.origin==='https://images.unsplash.com'&&event.request.destination==='image';
+ const isApprovedImage=url.origin==='https://images.unsplash.com';
  if(url.origin!==self.location.origin&&!isApprovedImage)return;
  event.respondWith((async()=>{
   const cache=await caches.open(CACHE);
