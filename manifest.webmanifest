@@ -1,1 +1,19 @@
-{"name":"الأميرة - تحدي المعرفة","short_name":"الأميرة","lang":"ar","dir":"rtl","start_url":"./","display":"standalone","background_color":"#0c1028","theme_color":"#10102b","description":"لعبة مسابقات ومعلومات عامة تعمل دون إنترنت","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{
+  "name": "الأميرة | مملكة المعرفة",
+  "short_name": "الأميرة",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#071421",
+  "theme_color": "#0b1b2d",
+  "description": "لعبة مسابقات عربية متكاملة تعمل دون إنترنت وتحفظ تقدمك على جهازك",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
