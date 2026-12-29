@@ -14,7 +14,7 @@ body:before{width:600px;height:600px;right:-240px;top:4%;background:radial-gradi
 @media(min-width:700px){.grid{grid-template-columns:repeat(4,1fr)}.stage-grid{grid-template-columns:repeat(3,1fr)}}@media(max-width:520px){.hero{min-height:320px;padding:28px 22px;background-position:58% center}.hero h2{font-size:35px}.hero p{font-size:13px}.tile{min-height:150px;padding:14px}.tile b{font-size:14px}.stage-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 body{background:linear-gradient(180deg,#06101ac9,#06101af2),url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=2200&q=90') center/cover fixed}.intro{background:linear-gradient(180deg,#07132199,#06101fee),url('https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=2000&q=90') center/cover}.hero{background:linear-gradient(90deg,#06101af2 0%,#071629c9 48%,#07162922 100%),url('https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=2000&q=90') center/cover;min-height:390px}.tile{background:linear-gradient(0deg,rgba(3,11,23,.96),rgba(3,11,23,.36)),var(--tile-image);background-size:cover;background-position:center;min-height:180px}.stage{background:linear-gradient(120deg,#0a1a2beF,#182e48dd),url('https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=850&q=75') center/cover;min-height:130px}.timerline{display:flex;justify-content:space-between;gap:10px;margin-top:15px;color:#f6dfac;font-size:12px;font-weight:bold}.timertrack{height:8px;background:#030b18;border-radius:20px;overflow:hidden;margin:8px 0 16px;border:1px solid #8d805b55}.timertrack i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#43d6b4,#f2d18a);transition:width .4s linear}.question{background:linear-gradient(135deg,#132b43f2,#09182af2);border:1px solid #d7b86f99;border-radius:22px;padding:24px 18px;margin:18px 0 14px;box-shadow:inset 0 0 35px #d8b66c0b,0 12px 35px #0005;min-height:130px;display:grid;place-items:center}.answer{min-height:58px;position:relative;padding:15px 52px 15px 14px;background:linear-gradient(110deg,#193650,#0e2238);border:1px solid #66809a;border-radius:15px;box-shadow:0 6px 15px #0003}.answer b{position:absolute;right:14px;top:50%;transform:translateY(-50%);width:28px;height:28px;display:grid;place-items:center;border:1px solid #e2c17c;border-radius:9px;color:#f7dfa7;background:#0a1729}.answer.good{background:linear-gradient(100deg,#11684e,#123d39)}.answer.bad{background:linear-gradient(100deg,#713047,#3c1d35)}.wallet{white-space:nowrap}</style></head><body>
 <div class="intro" id="intro"><div><div class="intro-crown">♛</div><h1>الأميرة</h1><p>مملكة المعرفة والتحدّي</p></div></div>
-<main class="app"><header class="top"><div class="brand"><div class="logo">♛</div><div><h1>الأميرة</h1><small>مملكة المعرفة والتحدّي</small></div></div><div class="topright"><button class="sound" id="soundBtn" onclick="toggleSound()" title="الصوت">♫</button><div class="wallet">◈ <span id="coins">250</span>　💎 <span id="gems">12</span></div></div></header>
+<main class="app"><header class="top"><div class="brand"><div class="logo">♛</div><div><h1>الأميرة</h1><small>مملكة المعرفة والتحدّي</small></div></div><div class="topright"><button class="sound" id="soundBtn" onclick="toggleSound()" title="الصوت">♫</button><div class="wallet">◈ <span id="coins">250</span>　جوهرة <span id="gems">12</span></div></div></header>
 <section id="home" class="screen active"><div class="hero"><div class="eyebrow">✦ مغامرتك تبدأ من هنا ✦</div><h2>من سيصبح<br>بطل المعرفة؟</h2><p>ادخل عالم الأسئلة والمراحل. اجمع النجوم والعملات، افتح تحديات جديدة، واثبت إن عقلك يقدر يوصل للقمة!</p><button class="primary" onclick="openStages()">ابدأ رحلة المليون　←</button><div class="hero-art">♛</div></div><div class="stats"><div class="stat"><b id="levelStat">1</b><small>المرحلة المفتوحة</small></div><div class="stat"><b id="winsStat">0</b><small>إجابات صحيحة</small></div><div class="stat"><b id="bestStat">0</b><small>أفضل نتيجة</small></div></div>
 <div class="section-head"><h3>اختار مغامرتك</h3><span>عوالم متنوعة كل يوم</span></div><div class="grid">
 <button class="tile" onclick="openStages()"><span class="corner">30 مرحلة</span><span class="emoji">♛</span><b>رحلة المليون</b><small>مراحل متدرجة وأسئلة جديدة</small></button>
@@ -26,7 +26,7 @@ body{background:linear-gradient(180deg,#06101ac9,#06101af2),url('https://images.
 <button class="tile" onclick="openAwards()"><span class="emoji">وسام</span><b>كؤوس وإنجازات</b><small>شوف وصلت لفين</small></button>
 <button class="tile" onclick="openStages()"><span class="emoji">خريطة</span><b>خريطة المراحل</b><small>30 محطة في طريق القمة</small></button></div><div class="footer">تعمل دون إنترنت بعد تثبيتها وتحميلها أول مرة • تقدمك محفوظ على جهازك</div></section>
 <section id="stages" class="screen"><button class="back" onclick="goHome()">← الرئيسية</button><div class="section-head"><h3>خريطة رحلة المليون</h3><span id="stageCount"></span></div><p class="notice">كل مرحلة لها مجموعة أسئلة خاصة بها. اجتزها لفتح المرحلة التالية. لن تتكرر أسئلة المرحلة نفسها.</p><div class="stage-grid" id="stageGrid"></div></section>
-<section id="game" class="screen"><button class="back" onclick="quitGame()">← خروج من الجولة</button><div class="panel"><div class="qhead"><span id="modeTitle">رحلة المليون</span><span id="qcount">السؤال 1 / 10</span></div><div class="timerline"><span id="questionClock">30 ثانية</span><span id="stageClock">وقت المرحلة 04:00</span></div><div class="timertrack"><i id="timerBar"></i></div><div class="progress"><i id="bar"></i></div><div class="qmeta"><span id="cat">معلومات عامة</span><b id="reward">الجائزة 100</b></div><div class="question" id="question"></div><div class="answers" id="answers"></div><div class="tools"><button class="tool" id="fifty" onclick="useTool('fifty')">½ حذف إجابتين</button><button class="tool" id="skip" onclick="useTool('skip')">↪ تخطي</button><button class="tool" id="hint" onclick="useTool('hint')">✦ تلميح</button><button class="tool" id="extra" onclick="useTool('extra')">＋ 10 ثوانٍ 💎1</button></div><div class="ladder" id="ladder"></div></div></section>
+<section id="game" class="screen"><button class="back" onclick="quitGame()">← خروج من الجولة</button><div class="panel"><div class="qhead"><span id="modeTitle">رحلة المليون</span><span id="qcount">السؤال 1 / 10</span></div><div class="timerline"><span id="questionClock">30 ثانية</span><span id="stageClock">وقت المرحلة 04:00</span></div><div class="timertrack"><i id="timerBar"></i></div><div class="progress"><i id="bar"></i></div><div class="qmeta"><span id="cat">معلومات عامة</span><b id="reward">الجائزة 100</b></div><div class="question" id="question"></div><div class="answers" id="answers"></div><div class="tools"><button class="tool" id="fifty" onclick="useTool('fifty')">½ حذف إجابتين</button><button class="tool" id="skip" onclick="useTool('skip')">↪ تخطي</button><button class="tool" id="hint" onclick="useTool('hint')">✦ تلميح</button><button class="tool" id="extra" onclick="useTool('extra')">＋ 10 ثوانٍ (جوهرة)</button></div><div class="ladder" id="ladder"></div></div></section>
 <section id="result" class="screen"><div class="panel result"><div class="medal" id="medal">♛</div><h2 id="resultTitle">أحسنت!</h2><p id="resultText"></p><div class="stats"><div class="stat"><b id="rCorrect">0</b><small>إجابات صحيحة</small></div><div class="stat"><b id="rCoins">0</b><small>عملات مكتسبة</small></div><div class="stat"><b id="rStars">0</b><small>نجوم المرحلة</small></div></div><button class="primary" style="margin-top:18px" onclick="openStages()">خريطة المراحل</button>　<button class="tool" onclick="goHome()">الرئيسية</button></div></section>
 <section id="shop" class="screen"><button class="back" onclick="goHome()">← الرئيسية</button><div class="section-head"><h3>متجر المهارات</h3><span>رصيدك <b id="shopCoins"></b> ◈</span></div><div class="panel" id="shopList"></div></section>
 <section id="awards" class="screen"><button class="back" onclick="goHome()">← الرئيسية</button><div class="section-head"><h3>كؤوس وإنجازات</h3><span>رحلتك تُسجّل إنجازاتك</span></div><div class="panel" id="awardList"></div></section>
@@ -360,11 +360,86 @@ const raw = `علوم|ما الكوكب المعروف بالكوكب الأحم
 منطق|قطار طوله 100 متر يعبر عمودًا في 5 ثوانٍ، ما سرعته؟|10 م/ث~15 م/ث~20 م/ث~25 م/ث|2
 منطق|إذا كانت كل A هي B ولا توجد B هي C، فهل يمكن أن تكون A هي C؟|نعم دائمًا~لا~أحيانًا~لا يمكن معرفة A|1
 منطق|ما الزاوية بين عقربي الساعة عند الثالثة تمامًا؟|45 درجة~60 درجة~90 درجة~180 درجة|2
-منطق|ثمن سلعة بعد خصم 20% أصبح 80، فما ثمنها قبل الخصم؟|90~96~100~120|2`;
+منطق|ثمن سلعة بعد خصم 20% أصبح 80، فما ثمنها قبل الخصم؟|90~96~100~120|2
+علوم|ما الوحدة الأساسية لقياس شدة التيار الكهربائي؟|الفولت~الأمبير~الأوم~الواط|1
+علوم|أي جزء من الخلية يحتوي على المادة الوراثية غالبًا؟|النواة~الغشاء~السيتوبلازم~الجدار|0
+علوم|ما الغاز الأكثر وفرة في الغلاف الجوي للأرض؟|الأكسجين~ثاني أكسيد الكربون~النيتروجين~الأرجون|2
+علوم|ما اسم تحول السائل إلى غاز من سطحه؟|التكاثف~التبخر~التجمد~الانصهار|1
+علوم|أي معدن سائل في درجة حرارة الغرفة؟|الحديد~النحاس~الزئبق~الألومنيوم|2
+علوم|ما العضو المسؤول عن ضخ الدم في جسم الإنسان؟|الكبد~القلب~الرئة~الكلى|1
+علوم|ما أقرب نجم إلى الأرض؟|الشمس~الشعرى~النسر الواقع~منكب الجوزاء|0
+علوم|ما الرمز الكيميائي للصوديوم؟|So~S~Na~N|2
+علوم|أي طبقة من الأرض نعيش عليها؟|اللب الداخلي~الوشاح~القشرة~اللب الخارجي|2
+علوم|ما اسم القوة التي تعاكس حركة جسم على سطح؟|الجاذبية~الاحتكاك~الطفو~المغناطيسية|1
+جغرافيا|ما عاصمة كندا؟|تورونتو~أوتاوا~فانكوفر~مونتريال|1
+جغرافيا|أي نهر يمر بمدينة بغداد؟|النيل~الفرات~دجلة~الأردن|2
+جغرافيا|ما أكبر جزيرة في العالم؟|مدغشقر~بورنيو~غرينلاند~بريطانيا|2
+جغرافيا|في أي قارة تقع سورينام؟|أفريقيا~آسيا~أمريكا الجنوبية~أوروبا|2
+جغرافيا|ما المضيق الذي يفصل المغرب عن إسبانيا؟|هرمز~جبل طارق~البوسفور~ملقا|1
+جغرافيا|ما عاصمة أستراليا؟|سيدني~ملبورن~كانبرا~بيرث|2
+جغرافيا|أي بحر يفصل شبه الجزيرة العربية عن أفريقيا؟|بحر العرب~البحر الأحمر~بحر قزوين~بحر البلطيق|1
+جغرافيا|ما أعلى قمة في أفريقيا؟|كليمنجارو~إيفرست~الأطلس~كينيا|0
+جغرافيا|أي دولة تُعرف بأرض الألف بحيرة؟|النرويج~فنلندا~آيسلندا~الدنمارك|1
+تاريخ|من أول رئيس للولايات المتحدة؟|أبراهام لينكولن~جورج واشنطن~توماس جيفرسون~جون آدامز|1
+تاريخ|في أي عام سقط جدار برلين؟|1987~1988~1989~1991|2
+تاريخ|أي حضارة بنت مدينة ماتشو بيتشو؟|المايا~الإنكا~الأزتك~الرومان|1
+تاريخ|من القائد القرطاجي الذي عبر جبال الألب؟|حنبعل~يوليوس قيصر~سكيبيو~الإسكندر|0
+تاريخ|ما اسم船 الرحلة التي وصل بها كولومبوس إلى العالم الجديد؟|سانتا ماريا~بيغل~فيكتوريا~إنديفور|0
+تاريخ|أي سلالة حكمت الصين وبنت أجزاء كبيرة من سورها الشهير؟|هان~مينغ~تودور~هابسبورغ|1
+تاريخ|من الخليفة الذي جمع الناس على مصحف واحد؟|أبو بكر الصديق~عمر بن الخطاب~عثمان بن عفان~علي بن أبي طالب|2
+تاريخ|ما المدينة التي كانت عاصمة الدولة العباسية؟|دمشق~بغداد~القاهرة~قرطبة|1
+رياضة|كم عدد أشواط مباراة كرة اليد؟|شوط واحد~شوطان~ثلاثة~أربعة|1
+رياضة|في أي رياضة تُستخدم الريشة والمضرب؟|الاسكواش~تنس الطاولة~الريشة الطائرة~التنس الأرضي|2
+رياضة|كم نقطة تُحتسب للتصويبة من خارج القوس في كرة السلة؟|نقطة~نقطتان~ثلاث نقاط~أربع نقاط|2
+رياضة|ما الدولة التي ابتكرت لعبة كرة الطاولة الحديثة؟|الصين~إنجلترا~اليابان~أمريكا|1
+رياضة|ما مدة الشوط الواحد في كرة القدم للرجال؟|35 دقيقة~40 دقيقة~45 دقيقة~50 دقيقة|2
+رياضة|ما اسم سباق الدراجات الشهير الذي يقام في فرنسا؟|جيرو ديتاليا~طواف فرنسا~فولتا إسبانيا~باريس روبيه|1
+أدب|من مؤلف رواية 1984؟|جورج أورويل~ألدوس هكسلي~إرنست همنغواي~جيمس جويس|0
+أدب|من صاحب رواية الشيخ والبحر؟|تولستوي~همنغواي~ديكنز~ماركيز|1
+أدب|من الشاعر العربي صاحب قصيدة نهج البردة؟|أحمد شوقي~المتنبي~البحتري~جرير|0
+أدب|ما جنسية الشاعر بابلو نيرودا؟|المكسيك~تشيلي~إسبانيا~الأرجنتين|1
+أدب|من مؤلف رواية أوليفر تويست؟|تشارلز ديكنز~فيكتور هوغو~مارك توين~توماس هاردي|0
+تكنولوجيا|أي بروتوكول يُستخدم لإرسال البريد الإلكتروني؟|SMTP~HTTP~SSH~DNS|0
+تكنولوجيا|ما وظيفة نظام التشغيل؟|إدارة موارد الجهاز~تصميم الصور فقط~تسريع الإنترنت فقط~تخزين كلمات المرور فقط|0
+تكنولوجيا|ما المقصود بالتشفير من طرف إلى طرف؟|تشفير البيانات بين طرفي الاتصال~حذف الرسائل تلقائيًا~ضغط الملفات~إخفاء اسم التطبيق|0
+تكنولوجيا|أي بنية بيانات تعمل بمبدأ آخر داخل أول خارج؟|Queue~Stack~Tree~Graph|1
+تكنولوجيا|ما الامتداد الشائع لملفات جداول البيانات في إكسل؟|.pptx~.xlsx~.docx~.html|1
+تكنولوجيا|ما الوحدة الشائعة لقياس سرعة نقل البيانات؟|هرتز~بت في الثانية~فولت~بكسل|1
+تكنولوجيا|ما الذي يميز البرمجيات مفتوحة المصدر؟|يمكن الاطلاع على شيفرتها وفق ترخيصها~لا تعمل دون إنترنت~لا تقبل التحديث~تعمل على جهاز واحد فقط|0
+لغة|ما إعراب كلمة «المعلم» في جملة «كرّم المدير المعلمَ»؟|فاعل~مفعول به~مبتدأ~خبر|1
+لغة|ما جمع كلمة «قنديل»؟|قناديل~قنادل~قنادلة~قنادلون|0
+لغة|أي الحروف من حروف العطف؟|لن~ثم~قد~إن|1
+لغة|ما ضد كلمة «شحيح»؟|بخيل~كريم~فقير~ضعيف|1
+لغة|ما نوع الفعل «استخرج»؟|ثلاثي مجرد~رباعي مجرد~خماسي مزيد~سداسي مزيد|2
+لغة|ما علامة جزم الفعل المضارع الصحيح الآخر؟|الفتحة~الضمة~السكون~حذف النون|2
+منطق|إذا كان اليوم الثلاثاء، فما اليوم بعد 100 يوم؟|الأربعاء~الخميس~الجمعة~السبت|1
+منطق|ما العدد الأولي التالي بعد 29؟|30~31~33~35|1
+منطق|إذا كان محيط مربع 36 سم، فما طول ضلعه؟|6 سم~8 سم~9 سم~12 سم|2
+منطق|ثلاث آلات تصنع 3 قطع في 3 دقائق، كم تصنع 6 آلات في 6 دقائق؟|6 قطع~9 قطع~12 قطعة~18 قطعة|2
+منطق|ما ناتج 15% من 200؟|15~20~25~30|3
+منطق|إذا كانت الساعة 2:20، فما الزاوية الأصغر بين العقربين؟|0 درجة~10 درجات~20 درجة~30 درجة|1
+منطق|ما العدد الناقص: 2، 6، 12، 20، 30، ؟|36~40~42~48|2
+منطق|لدى أحمد ضعف ما لدى علي، ومجموعهما 30، فكم لدى أحمد؟|10~15~20~25|2
+علوم|أي فيتامين ينتجه الجلد عند التعرض لأشعة الشمس؟|فيتامين A~فيتامين B12~فيتامين C~فيتامين D|3
+علوم|ما اسم أصغر عظمة في جسم الإنسان؟|عظمة الركاب~عظمة الفخذ~عظمة القص~عظمة الترقوة|0
+جغرافيا|ما عاصمة نيوزيلندا؟|أوكلاند~ويلينغتون~كرايستشيرش~دنيدن|1
+جغرافيا|أي دولة تقع فيها مدينة كيوتو؟|الصين~كوريا الجنوبية~اليابان~تايلاند|2
+تاريخ|ما اسم المعركة التي أنهت حكم نابليون نهائيًا؟|واترلو~أوسترليتز~طرفالغار~لايبزيغ|0
+تاريخ|من الملكة المصرية المرتبطة بمدينة الإسكندرية في العصر البطلمي؟|حتشبسوت~كليوباترا السابعة~نفرتيتي~تيي|1
+رياضة|كم لاعبًا يبدأ به فريق كرة القدم داخل الملعب؟|9~10~11~12|2
+رياضة|في أي رياضة تُمنح ميدالية «الجراند سلام»؟|التنس~كرة اليد~السباحة~المصارعة|0
+أدب|من مؤلف رواية مئة عام من العزلة؟|ماركيز~بورخيس~نيرودا~لوسادا|0
+أدب|من صاحب مسرحية تاجر البندقية؟|شكسبير~موليير~إبسن~تشيخوف|0
+تكنولوجيا|ما اسم الذاكرة التي تحتفظ بالبيانات دون كهرباء؟|RAM~Cache~ROM~Register|2
+تكنولوجيا|ما وظيفة جدار الحماية في الشبكات؟|تنظيم ومراقبة حركة المرور~زيادة دقة الشاشة~تبريد المعالج~ضغط الملفات|0
+لغة|ما نوع «الذي»؟|اسم إشارة~اسم موصول~حرف جر~ضمير منفصل|1
+لغة|ما مصدر الفعل «استغفر»؟|غفران~استغفار~غافر~مغفرة|1
+منطق|إذا كان نصف عدد يساوي 18، فما العدد؟|9~27~36~48|2
+منطق|كم ضلعًا في الشكل السداسي؟|5~6~7~8|1`;
 const bank=raw.trim().split('\n').map((line,id)=>{let p=line.split('|');return{id,cat:p[0],q:p[1],a:p[2].split('~'),correct:+p[3]}}).filter(x=>x.a.length===4);
 const riddles=[['ما الشيء الذي له أسنان ولا يعض؟',['المشط','المنشار','التمساح','المفتاح'],0],['شيء كلما أخذت منه كبر؟',['الحفرة','العمر','الظل','الكتاب'],0],['ما الشيء الذي تملكه ويستخدمه الناس أكثر منك؟',['اسمك','هاتفك','قلمك','وقتك'],0],['بيت بلا أبواب ولا نوافذ؟',['بيت الشعر','العنكبوت','البيضة','القفص'],2],['ما الذي يكتب ولا يقرأ؟',['القلم','الكتاب','الطالب','المعلم'],0],['ما الذي يسمع بلا أذن ويتكلم بلا لسان؟',['الصدى','المرآة','الظل','الباب'],0],['ما الشيء الذي يزداد بللاً كلما جفف؟',['المنشفة','الصابون','الهواء','الرمل'],0],['ما الشيء الذي له عين ولا يرى؟',['الإبرة','الإنسان','النسر','السمكة'],0],['ما الذي يمشي ويقف وليس له أرجل؟',['الساعة','الطاولة','الحذاء','القلم'],0],['ما الشيء الذي إذا كسرته لا تسمع له صوتًا؟',['الوعد','الزجاج','الحجر','الخشب'],0],['ما العدد التالي 5، 10، 20، 40؟',['45','60','80','100'],2],['إذا كان لديك 3 تفاحات وأخذت 2، فكم معك؟',['1','2','3','5'],1]];
 let saveData=JSON.parse(localStorage.getItem('ameera-v2')||'null')||{coins:250,gems:12,unlocked:1,stars:{},wins:0,best:0,played:0,owned:{fifty:2,skip:2,hint:2},ach:[],sound:true};if(!Number.isFinite(saveData.gems))saveData.gems=12;let stage=1,mode='stage',questions=[],qi=0,correct=0,earned=0,toolsUsed={},timer=null,seconds=30,questionLimit=30,stageLimit=240,stageDeadline=0,questionDeadline=0,startedAt=0,finished=false;
-const stageNames=['بوابة المعرفة','حديقة الاكتشاف','حول العالم','أسرار الطبيعة','حكايات التاريخ','ميدان الأبطال','مكتبة الأدب','عالم التقنية','لسان العرب','مختبر التفكير','رحلة العلماء','خرائط العالم','حضارات خالدة','أسرار الفضاء','عباقرة الرياضيات','كنوز العلوم','أبطال الملاعب','روائع الرواية','هندسة المستقبل','تحدي الذاكرة','بحار ومحيطات','عصور وتحولات','أسرار الفيزياء','ممالك الحيوان','قواعد اللغة','منطق المحترفين','ألغاز النخبة','موسوعة العقول','تحدي العباقرة','طريق التاج','قمة التحدي','عرش المعرفة','أسطورة المليون'];
+const stageNames=['بوابة المعرفة','حديقة الاكتشاف','حول العالم','أسرار الطبيعة','حكايات التاريخ','ميدان الأبطال','مكتبة الأدب','عالم التقنية','لسان العرب','مختبر التفكير','رحلة العلماء','خرائط العالم','حضارات خالدة','أسرار الفضاء','عباقرة الرياضيات','كنوز العلوم','أبطال الملاعب','روائع الرواية','هندسة المستقبل','تحدي الذاكرة','بحار ومحيطات','عصور وتحولات','أسرار الفيزياء','ممالك الحيوان','قواعد اللغة','منطق المحترفين','ألغاز النخبة','موسوعة العقول','تحدي العباقرة','طريق التاج','قمة التحدي','عرش المعرفة','أسطورة المليون','أكاديمية النخبة','عقول المستقبل','تاج العلماء','المعرفة العليا','المواجهة الكبرى','بوابة الخلود','مليونير المعرفة'];
 const stageCats=[['علوم','جغرافيا','تاريخ','رياضة','أدب','تكنولوجيا','لغة','منطق','فن'],['علوم'],['جغرافيا'],['تاريخ'],['رياضة'],['أدب'],['تكنولوجيا'],['لغة'],['منطق'],['علوم'],['جغرافيا'],['تاريخ'],['رياضة'],['أدب'],['تكنولوجيا'],['لغة'],['منطق'],['علوم'],['جغرافيا','تاريخ','علوم'],['علوم','جغرافيا','تاريخ','رياضة','أدب','تكنولوجيا','لغة','منطق'],['علوم'],['جغرافيا'],['تاريخ'],['رياضة'],['أدب'],['تكنولوجيا'],['لغة'],['منطق'],['علوم','جغرافيا','تاريخ']];
 const $=id=>document.getElementById(id);function persist(){localStorage.setItem('ameera-v2',JSON.stringify(saveData));refresh()}function refresh(){$('coins').textContent=saveData.coins;$('gems').textContent=saveData.gems;$('levelStat').textContent=saveData.unlocked;$('winsStat').textContent=saveData.wins;$('bestStat').textContent=saveData.best}
 function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));$(id).classList.add('active')}function toast(t){$('toast').textContent=t;$('toast').style.display='block';setTimeout(()=>$('toast').style.display='none',1800)}function shuffle(a){let b=[...a];for(let i=b.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
