@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#10102b"><meta name="description" content="الأميرة — عالم الأسئلة والتحديات والمعلومات"><link rel="manifest" href="manifest.webmanifest"><title>الأميرة | تحدّي المعرفة</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap');
+:root{--bg:#0c1028;--panel:#171c3e;--panel2:#202650;--gold:#f6c85f;--gold2:#ffe7a3;--cyan:#55d9dc;--muted:#aab2d0;--line:#343c6d;--good:#42d6a4;--bad:#ff7186}*{box-sizing:border-box}html{background:var(--bg)}body{margin:0;color:#fff;font-family:Cairo,system-ui,sans-serif;min-height:100vh;background:radial-gradient(ellipse at 50% -15%,#424078 0%,#171b43 38%,#0b1027 75%);background-attachment:fixed}button{font:inherit;cursor:pointer;border:0;color:inherit}.app{max-width:920px;margin:auto;padding:18px 16px 44px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:10px}.crown{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(145deg,#ffe7a3,#c58b25);color:#22234a;font-size:27px;box-shadow:0 7px 25px #f6c85f33}.brand h1{font-size:21px;margin:0;font-weight:900;letter-spacing:.3px}.brand small{display:block;color:var(--muted);font-size:11px;margin-top:-3px}.wallet{border:1px solid #66552c;background:#292746;border-radius:30px;padding:8px 13px;color:var(--gold2);font-weight:800;font-size:13px}.hero{margin:24px 0 18px;border:1px solid #65552e;border-radius:25px;padding:24px 22px;position:relative;overflow:hidden;background:linear-gradient(120deg,#29234d,#17234b 60%,#143a55);box-shadow:0 18px 55px #0005}.hero:after{content:"♛";position:absolute;font-size:170px;opacity:.07;left:12px;top:-55px}.eyebrow{color:var(--gold);font-size:12px;font-weight:800}.hero h2{font-size:clamp(25px,5vw,38px);line-height:1.3;margin:7px 0}.hero p{color:#c4cbe3;margin:7px 0 17px;font-size:13px}.primary{background:linear-gradient(110deg,#ffe49a,#d99b32);color:#24203b;border-radius:14px;padding:12px 20px;font-weight:900;box-shadow:0 8px 25px #e9b74633}.ghost{background:#ffffff0b;border:1px solid var(--line);border-radius:13px;padding:10px 15px}.section-title{display:flex;align-items:center;justify-content:space-between;margin:23px 2px 12px}.section-title h3{margin:0;font-size:16px}.section-title span{font-size:11px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tile{background:linear-gradient(145deg,#20264e,#151a39);border:1px solid #333d70;border-radius:19px;padding:17px 15px;min-height:126px;text-align:right;transition:.2s}.tile:active{transform:scale(.98)}.tile .ico{font-size:27px}.tile b{display:block;margin-top:6px;font-size:14px}.tile small{color:var(--muted);font-size:11px}.tile .tag{float:left;color:var(--gold);font-size:10px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:14px}.stat{background:#ffffff09;border:1px solid #343c6d;border-radius:15px;padding:11px;text-align:center}.stat strong{display:block;color:var(--gold2);font-size:18px}.stat small{color:var(--muted);font-size:10px}.screen{display:none}.screen.active{display:block}.back{background:#ffffff0d;border:1px solid var(--line);padding:8px 13px;border-radius:12px;margin:15px 0}.panel{background:linear-gradient(145deg,#1d244b,#121833);border:1px solid #364071;border-radius:22px;padding:18px;margin:12px 0}.qtop{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px}.progress{height:7px;background:#090f25;border-radius:9px;margin:13px 0 19px;overflow:hidden}.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--cyan),var(--gold));width:0;transition:.3s}.prize{display:flex;justify-content:space-between;color:var(--gold2);font-size:12px}.question{font-size:clamp(18px,4vw,24px);font-weight:800;text-align:center;line-height:1.65;margin:18px 4px 20px}.answers{display:grid;gap:10px}.answer{padding:13px 14px;border-radius:14px;text-align:right;background:#252d59;border:1px solid #465184;font-size:14px}.answer:hover{border-color:var(--gold)}.answer.correct{background:#14513f;border-color:var(--good)}.answer.wrong{background:#5b2639;border-color:var(--bad)}.answer:disabled{cursor:default}.tools{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:16px}.tool{background:#26315e;border:1px solid #52618f;color:var(--gold2);border-radius:12px;padding:9px 12px;font-size:12px}.tool:disabled{opacity:.35}.ladder{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:15px}.step{background:#ffffff0b;border:1px solid #313b6b;border-radius:9px;padding:7px 2px;text-align:center;font-size:10px;color:#c5cce1}.step.on{background:#6c5426;border-color:var(--gold);color:white}.step.safe{border-color:#3b9e83;color:#75e3c2}.result{text-align:center;padding:26px 10px}.result .big{font-size:48px}.result h2{color:var(--gold2)}.result p{color:var(--muted)}.listrow{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid #ffffff12}.listrow:last-child{border:0}.muted{color:var(--muted)}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#fff;color:#15182e;border-radius:12px;padding:10px 16px;font-size:13px;font-weight:800;display:none;z-index:5;box-shadow:0 8px 35px #0008}.footer{text-align:center;color:#7f89ad;font-size:10px;margin-top:28px}@media(min-width:650px){.grid{grid-template-columns:repeat(3,1fr)}.tile{min-height:145px;padding:20px}}@media(max-width:370px){.grid{gap:8px}.tile{padding:12px}.wallet{font-size:11px}}
+</style></head><body><main class="app">
+<header class="top"><div class="brand"><div class="crown">♛</div><div><h1>الأميرة</h1><small>تحدّي المعرفة والذكاء</small></div></div><div class="wallet">◈ <span id="coins">250</span> عملة</div></header>
+<section id="home" class="screen active"><div class="hero"><div class="eyebrow">مستعد للتحدّي؟</div><h2>هل تقدر توصل<br>لقمة المليون؟</h2><p>اختبر معلوماتك، اجمع العملات، وافتح مستويات أصعب في رحلة مليانة مفاجآت.</p><button class="primary" onclick="startGame('million')">ابدأ التحدّي ←</button></div>
+<div class="stats"><div class="stat"><strong id="levelStat">1</strong><small>المستوى الحالي</small></div><div class="stat"><strong id="winsStat">0</strong><small>إجابات صحيحة</small></div><div class="stat"><strong id="bestStat">0</strong><small>أفضل جائزة</small></div></div>
+<div class="section-title"><h3>عوالم اللعب</h3><span>اختار مغامرتك</span></div><div class="grid">
+<button class="tile" onclick="startGame('million')"><span class="tag">الأشهر</span><div class="ico">🏆</div><b>من سيربح المليون</b><small>15 سؤال وجائزة كبرى</small></button>
+<button class="tile" onclick="showCategories()"><div class="ico">🧠</div><b>اختبر معلوماتك</b><small>مجالات وأسئلة متنوعة</small></button>
+<button class="tile" onclick="startGame('speed')"><div class="ico">⚡</div><b>تحدّي السرعة</b><small>جاوب قبل انتهاء الوقت</small></button>
+<button class="tile" onclick="startGame('truefalse')"><div class="ico">🎯</div><b>صح أم خطأ</b><small>اختبر سرعة تفكيرك</small></button>
+<button class="tile" onclick="startGame('riddle')"><div class="ico">🔐</div><b>ألغاز وذكاء</b><small>فكّر خارج الصندوق</small></button>
+<button class="tile" onclick="openAchievements()"><div class="ico">🏅</div><b>إنجازاتي</b><small>شارات ومكافآت</small></button>
+<button class="tile" onclick="openShop()"><div class="ico">💎</div><b>متجر المهارات</b><small>اشترِ وسائل مساعدة</small></button>
+<button class="tile" onclick="openProgress()"><div class="ico">🗺️</div><b>خريطة المستويات</b><small>تابع طريقك للقمة</small></button>
+</div><div class="footer">اللعبة تحفظ تقدمك على جهازك — تعمل دون اتصال بالإنترنت</div></section>
+<section id="game" class="screen"><button class="back" onclick="goHome()">← الرئيسية</button><div class="panel"><div class="qtop"><span id="modeName">من سيربح المليون</span><span id="qcount">السؤال 1 من 15</span></div><div class="progress"><i id="bar"></i></div><div class="prize"><span id="category">معلومات عامة</span><b id="prize">الجائزة: 100</b></div><div class="question" id="question">السؤال يظهر هنا</div><div class="answers" id="answers"></div><div class="tools"><button class="tool" id="fifty" onclick="useFifty()">½ حذف إجابتين</button><button class="tool" id="skip" onclick="useSkip()">↪ تخطي السؤال</button><button class="tool" id="hint" onclick="useHint()">✦ تلميح</button></div><div class="ladder" id="ladder"></div></div></section>
+<section id="categories" class="screen"><button class="back" onclick="goHome()">← الرئيسية</button><div class="section-title"><h3>اختار المجال</h3><span>كل مجال فيه أسئلة مختلفة</span></div><div class="grid" id="catGrid"></div></section>
+<section id="result" class="screen"><div class="panel result"><div class="big" id="resultIcon">🏆</div><h2 id="resultTitle">أحسنت!</h2><p id="resultText"></p><div class="stats"><div class="stat"><strong id="resultCorrect">0</strong><small>إجابات صحيحة</small></div><div class="stat"><strong id="resultCoins">0</strong><small>عملات مكتسبة</small></div><div class="stat"><strong id="resultLevel">1</strong><small>المستوى</small></div></div><button class="primary" style="margin-top:20px" onclick="goHome()">العودة للرئيسية</button></div></section>
+<section id="shop" class="screen"><button class="back" onclick="goHome()">← الرئيسية</button><div class="section-title"><h3>متجر المهارات</h3><span>رصيدك: <b id="shopCoins">250</b> ◈</span></div><div class="panel" id="shopList"></div></section>
+<section id="achievements" class="screen"><button class="back" onclick="goHome()">← الرئيسية</button><div class="section-title"><h3>إنجازاتي</h3><span>كل خطوة تستحق التقدير</span></div><div class="panel" id="achList"></div></section>
+<section id="progress" class="screen"><button class="back" onclick="goHome()">← الرئيسية</button><div class="section-title"><h3>خريطة التقدم</h3><span>رحلتك نحو القمة</span></div><div class="panel" id="progressList"></div></section>
+</main><div class="toast" id="toast"></div>
+<script>
+const bank=[
+['جغرافيا','ما عاصمة اليابان؟',['طوكيو','بكين','سيول','بانكوك'],0],
+['علوم','ما الكوكب المعروف بالكوكب الأحمر؟',['الزهرة','المريخ','زحل','عطارد'],1],
+['تاريخ','في أي دولة توجد أهرامات الجيزة؟',['السودان','المكسيك','مصر','العراق'],2],
+['علوم','ما الغاز الذي تمتصه النباتات في عملية البناء الضوئي؟',['الأكسجين','النيتروجين','الهيدروجين','ثاني أكسيد الكربون'],3],
+['رياضة','كم عدد لاعبي فريق كرة القدم داخل الملعب؟',['9','10','11','12'],2],
+['أدب','من مؤلف رواية البؤساء؟',['فيكتور هوجو','تولستوي','نجيب محفوظ','شكسبير'],0],
+['علوم','ما أكبر عضو في جسم الإنسان؟',['القلب','الكبد','الجلد','الرئة'],2],
+['جغرافيا','ما أطول نهر في قارة أفريقيا؟',['النيل','الكونغو','النيجر','الزمبيزي'],0],
+['تكنولوجيا','ماذا تعني CPU في الحاسوب؟',['وحدة التخزين','وحدة المعالجة المركزية','ذاكرة عشوائية','كارت الشاشة'],1],
+['تاريخ','من أول الخلفاء الراشدين؟',['عمر بن الخطاب','عثمان بن عفان','علي بن أبي طالب','أبو بكر الصديق'],3],
+['علوم','ما الرمز الكيميائي للماء؟',['CO2','H2O','O2','NaCl'],1],
+['جغرافيا','ما أكبر محيط على الأرض؟',['الأطلسي','الهندي','الهادئ','المتجمد الشمالي'],2],
+['لغة','كم عدد حروف اللغة العربية؟',['26','27','28','29'],2],
+['رياضة','في أي رياضة تُستخدم الريشة؟',['التنس','الريشة الطائرة','الإسكواش','الجولف'],1],
+['علوم','ما وحدة قياس شدة التيار الكهربائي؟',['الفولت','الأوم','الأمبير','الواط'],2],
+['تاريخ','أين بدأت الألعاب الأولمبية القديمة؟',['روما','اليونان','مصر','الصين'],1],
+['جغرافيا','ما عاصمة كندا؟',['تورونتو','فانكوفر','مونتريال','أوتاوا'],3],
+['علوم','أي جزء من النبات يمتص الماء من التربة؟',['الأوراق','الجذور','الساق','الزهرة'],1],
+['فن','من رسم لوحة الموناليزا؟',['بيكاسو','فان جوخ','ليوناردو دافنشي','رامبرانت'],2],
+['تكنولوجيا','ما الشركة التي طورت نظام أندرويد؟',['مايكروسوفت','جوجل','آبل','سامسونج'],1],
+['جغرافيا','ما الدولة التي تُعرف بأرض الشمس المشرقة؟',['الصين','تايلاند','اليابان','الهند'],2],
+['علوم','ما أسرع حيوان بري؟',['الأسد','الفهد','الحصان','الغزال'],1],
+['تاريخ','من بنى مدينة بغداد المدورة؟',['هارون الرشيد','المأمون','أبو جعفر المنصور','صلاح الدين'],2],
+['لغة','ما جمع كلمة كتاب؟',['كتابات','كاتبون','كتب','مكتبات'],2],
+['علوم','كم عدد عظام الإنسان البالغ تقريبًا؟',['106','206','306','406'],1],
+['جغرافيا','في أي قارة تقع دولة البرازيل؟',['أفريقيا','آسيا','أمريكا الجنوبية','أوروبا'],2],
+['رياضة','كم دقيقة مدة مباراة كرة القدم الأصلية دون الوقت بدل الضائع؟',['60','80','90','100'],2],
+['علوم','ما أقرب نجم إلى الأرض؟',['الشمس','الشعرى','سهيل','النسر الواقع'],0],
+['تاريخ','ما الحضارة التي بنت مدينة ماتشو بيتشو؟',['المايا','الإنكا','الرومان','الإغريق'],1],
+['تكنولوجيا','ما لغة الترميز الأساسية لبناء هيكل صفحات الويب؟',['Python','HTML','C++','SQL'],1],
+['علوم','أي معدن يكون سائلاً في درجة حرارة الغرفة؟',['الحديد','النحاس','الزئبق','الألومنيوم'],2],
+['جغرافيا','ما عاصمة أستراليا؟',['سيدني','ملبورن','كانبرا','بيرث'],2],
+['أدب','من كتب الأيام؟',['طه حسين','العقاد','توفيق الحكيم','أحمد شوقي'],0],
+['علوم','ما القوة التي تجذب الأجسام نحو الأرض؟',['الاحتكاك','الجاذبية','المغناطيسية','الطفو'],1],
+['تاريخ','في أي عام انتهت الحرب العالمية الثانية؟',['1943','1944','1945','1946'],2],
+['رياضة','كم عدد الحلقات في شعار الألعاب الأولمبية؟',['4','5','6','7'],1],
+['جغرافيا','ما أصغر قارة من حيث المساحة؟',['أوروبا','أستراليا','أنتاركتيكا','أمريكا الجنوبية'],1],
+['علوم','ما الفيتامين الذي ينتجه الجسم عند التعرض للشمس؟',['A','B12','C','D'],3],
+['فن','ما الآلة الموسيقية التي لها مفاتيح سوداء وبيضاء؟',['الكمان','البيانو','الناي','العود'],1],
+['تكنولوجيا','ما معنى WWW؟',['شبكة الويب العالمية','نظام تشغيل','لغة برمجة','ذاكرة ويب'],0],
+['جغرافيا','ما البحر الذي يفصل بين أفريقيا وأوروبا؟',['الأحمر','العربي','المتوسط','قزوين'],2],
+['علوم','ما العضو المسؤول عن ضخ الدم؟',['الرئة','القلب','الكلى','المعدة'],1],
+['تاريخ','من القائد الذي حرر القدس عام 1187؟',['طارق بن زياد','صلاح الدين الأيوبي','عمرو بن العاص','قطز'],1],
+['لغة','ما مضاد كلمة شجاع؟',['قوي','جريء','جبان','كريم'],2],
+['علوم','كم عدد كواكب المجموعة الشمسية؟',['7','8','9','10'],1],
+['جغرافيا','ما أعلى جبل في العالم؟',['كليمنجارو','إيفرست','الألب','الأطلس'],1],
+['رياضة','أي منتخب فاز بكأس العالم 2022؟',['فرنسا','الأرجنتين','البرازيل','المغرب'],1],
+['علوم','ما اسم تحول السائل إلى غاز؟',['التكاثف','التجمد','التبخر','الانصهار'],2],
+['تاريخ','ما عاصمة الدولة العباسية؟',['دمشق','القاهرة','بغداد','قرطبة'],2],
+['علوم','ما الحيوان الذي يُلقب بسفينة الصحراء؟',['الحصان','الجمل','الفيل','الغزال'],1],
+['منطق','إذا كان اليوم الاثنين، فما اليوم بعد 10 أيام؟',['الأربعاء','الخميس','الجمعة','السبت'],1],
+['منطق','ما العدد التالي: 2، 4، 8، 16، ؟',['18','24','30','32'],3],
+['منطق','شيء كلما أخذت منه كبر، ما هو؟',['الحفرة','العمر','الظل','الكتاب'],0],
+['علوم','أي حاسة ترتبط بالأذن؟',['البصر','السمع','الشم','التذوق'],1],
+['جغرافيا','ما عاصمة المغرب؟',['الدار البيضاء','مراكش','الرباط','فاس'],2],
+['تاريخ','من اكتشف البنسلين؟',['نيوتن','ألكسندر فلمنج','باستور','أينشتاين'],1],
+['علوم','ما الكوكب الأكبر في المجموعة الشمسية؟',['الأرض','زحل','المشتري','نبتون'],2],
+['تكنولوجيا','ما الامتداد الشائع لملفات صفحات الويب؟',['.mp3','.html','.jpg','.exe'],1],
+['أدب','من صاحب لقب أمير الشعراء؟',['حافظ إبراهيم','أحمد شوقي','المتنبي','نزار قباني'],1],
+['جغرافيا','ما عاصمة السعودية؟',['جدة','مكة','الرياض','الدمام'],2],
+['علوم','ما الجزء الذي يحمل المعلومات الوراثية؟',['DNA','البلازما','النشا','الكالسيوم'],0],
+['رياضة','كم عدد لاعبي فريق كرة السلة داخل الملعب؟',['4','5','6','7'],1],
+['تاريخ','أي حضارة استخدمت الكتابة المسمارية؟',['السومرية','الرومانية','الإغريقية','الفينيقية'],0],
+['علوم','ما درجة غليان الماء عند سطح البحر مئوية؟',['50','75','100','120'],2],
+['جغرافيا','ما أكبر دولة في العالم مساحة؟',['كندا','الصين','روسيا','أمريكا'],2],
+['لغة','ما نوع كلمة «يكتب»؟',['اسم','فعل','حرف','صفة'],1],
+['علوم','ما الغاز الأكثر وفرة في الغلاف الجوي؟',['الأكسجين','النيتروجين','ثاني أكسيد الكربون','الهيدروجين'],1],
+['تاريخ','من أول إنسان صعد إلى الفضاء؟',['نيل أرمسترونغ','يوري جاجارين','باز ألدرن','جون جلين'],1],
+['جغرافيا','ما عاصمة إيطاليا؟',['ميلانو','البندقية','روما','نابولي'],2],
+['منطق','إذا كان 5 عمال ينجزون عملاً في 5 أيام، فكم يحتاج 10 عمال بالمعدل نفسه؟',['يومين ونصف','5 أيام','10 أيام','يوم واحد'],0],
+['علوم','ما وحدة قياس الطاقة في النظام الدولي؟',['نيوتن','جول','باسكال','متر'],1],
+['فن','أي من هذه الألوان ينتج من مزج الأزرق والأصفر؟',['بنفسجي','برتقالي','أخضر','أحمر'],2],
+['جغرافيا','في أي دولة تقع مدينة إسطنبول؟',['اليونان','تركيا','بلغاريا','قبرص'],1],
+['علوم','أي كائن يصنع غذاءه غالبًا باستخدام ضوء الشمس؟',['النبات الأخضر','الفطر','الأسد','الإنسان'],0],
+['تاريخ','من مؤسس علم الاجتماع الحديث؟',['ابن خلدون','أرسطو','أفلاطون','ابن سينا'],0],
+['رياضة','ما الرياضة التي تُعرف ببطولة ويمبلدون؟',['الجولف','التنس','الكريكيت','السباحة'],1],
+['علوم','ما أصغر وحدة بنائية للمادة تحتفظ بخواص العنصر؟',['الجزيء','الذرة','الخلية','النواة'],1],
+['جغرافيا','ما عاصمة ألمانيا؟',['ميونخ','هامبورج','برلين','فرانكفورت'],2],
+['لغة','كم عدد حركات التشكيل الأساسية؟',['2','3','4','5'],1],
+['علوم','أي كوكب يشتهر بحلقاته الواضحة؟',['المريخ','زحل','عطارد','الأرض'],1],
+['تاريخ','ما اسم السفينة التي وصل بها الحجاج إلى العالم الجديد في رحلة كولومبوس الشهيرة؟',['سانتا ماريا','تيتانيك','بيغل','ماي فلاور'],0],
+['جغرافيا','ما عاصمة الجزائر؟',['وهران','قسنطينة','الجزائر','عنابة'],2],
+['علوم','أي من التالي مصدر طاقة متجدد؟',['الفحم','النفط','الطاقة الشمسية','الغاز الطبيعي'],2],
+['منطق','ما نصف العدد 3/4؟',['3/8','1/2','2/3','3/2'],0],
+['تكنولوجيا','أي جهاز يُستخدم لإدخال النصوص إلى الحاسوب؟',['الشاشة','الطابعة','لوحة المفاتيح','السماعة'],2],
+['تاريخ','ما الحضارة القديمة التي اشتهرت بمدينة قرطاج؟',['الفينيقية','الفارسية','الصينية','الهندية'],0],
+['علوم','ما اسم مركز الذرة؟',['الإلكترون','النواة','الغلاف','البروتون'],1],
+['جغرافيا','ما عاصمة الأردن؟',['إربد','العقبة','عمان','الزرقاء'],2],
+['رياضة','كم شوطًا في مباراة كرة الطائرة القياسية كحد أقصى؟',['3','4','5','6'],2],
+['أدب','من مؤلف مسرحية هاملت؟',['شكسبير','موليير','تشيخوف','دانتي'],0],
+['علوم','ما العضوان المسؤولان عن تنقية الدم وإنتاج البول؟',['الرئتان','الكليتان','الكبد','الأمعاء'],1],
+['جغرافيا','أي دولة تشتهر بقناة بنما؟',['المكسيك','بنما','كوبا','تشيلي'],1],
+['منطق','إذا كانت كل الورود زهورًا، فهل كل الزهور ورود؟',['نعم دائمًا','لا','أحيانًا فقط','لا يمكن معرفة أن الورود زهور'],1],
+['علوم','ما سرعة الضوء التقريبية في الفراغ؟',['30 ألف كم/ث','300 ألف كم/ث','3 ملايين كم/ث','150 ألف كم/ث'],1],
+['تاريخ','ما اسم المعاهدة التي أنهت الحرب العالمية الأولى مع ألمانيا؟',['فرساي','لوزان','روما','باريس'],0],
+['جغرافيا','ما عاصمة النرويج؟',['ستوكهولم','أوسلو','هلسنكي','كوبنهاجن'],1],
+['علوم','أي فصيلة دم تُعرف بالمانح العام لخلايا الدم الحمراء؟',['AB موجب','O سالب','A موجب','B سالب'],1],
+['رياضة','في أي رياضة يُستخدم مصطلح «هاتريك»؟',['كرة القدم','السباحة فقط','الملاكمة فقط','الرماية فقط'],0],
+['تكنولوجيا','ما وظيفة نظام GPS الأساسية؟',['تحرير الصور','تحديد الموقع','ضغط الملفات','تشغيل الصوت'],1],
+['تاريخ','أي عالم وضع قوانين الحركة الثلاثة؟',['أينشتاين','نيوتن','جاليليو','فاراداي'],1],
+['جغرافيا','ما عاصمة كوريا الجنوبية؟',['طوكيو','بوسان','سيول','بيونغ يانغ'],2],
+['علوم','ما اسم العملية التي تنقسم فيها الخلية إلى خليتين متماثلتين؟',['التبخر','الانقسام المتساوي','التلقيح','التنفس'],1]
+];
+const riddles=[['ما الشيء الذي له أسنان ولا يعض؟',['المشط','المنشار','التمساح','المفتاح'],0],['ما الشيء الذي يمشي بلا أرجل ويبكي بلا عيون؟',['السحاب','الساعة','النهر','القلم'],0],['ما العدد الذي إذا ضربته في نفسه ثم أضفت إليه نفسه كان الناتج 12؟',['2','3','4','6'],1],['بيت ليس له أبواب ولا نوافذ، فما هو؟',['بيت الشعر','بيت العنكبوت','البيضة','القفص'],2],['ما الشيء الذي تملكه لكن يستخدمه الناس أكثر منك؟',['اسمك','هاتفك','قلمك','وقتك'],0]];
+let state=JSON.parse(localStorage.getItem('ameera-save')||'null')||{coins:250,level:1,wins:0,best:0,played:0,owned:{fifty:0,skip:0,hint:0},ach:[]};let current=[],idx=0,correct=0,mode='million',used={fifty:false,skip:false,hint:false},timer=null,seconds=15,activeCategory='الكل';
+const prizes=[100,200,300,500,1000,2000,4000,8000,16000,32000,64000,125000,250000,500000,1000000];
+function save(){localStorage.setItem('ameera-save',JSON.stringify(state));updateTop()}
+function updateTop(){document.getElementById('coins').textContent=state.coins;document.getElementById('levelStat').textContent=state.level;document.getElementById('winsStat').textContent=state.wins;document.getElementById('bestStat').textContent=state.best}
+function show(id){document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active')}
+function toast(t){let el=document.getElementById('toast');el.textContent=t;el.style.display='block';setTimeout(()=>el.style.display='none',1900)}
+function shuffle(a){return [...a].sort(()=>Math.random()-.5)}
+function goHome(){clearInterval(timer);show('home');save()}
+function showCategories(){let cats=['جغرافيا','علوم','تاريخ','رياضة','أدب','تكنولوجيا','لغة','منطق','فن'];document.getElementById('catGrid').innerHTML=cats.map(c=>'<button class="tile" onclick="startCategory(\''+c+'\')"><div class="ico">✦</div><b>'+c+'</b><small>أسئلة متنوعة في '+c+'</small></button>').join('');show('categories')}
+function startCategory(c){activeCategory=c;startGame('category')}
+function startGame(m){mode=m;idx=0;correct=0;used={fifty:false,skip:false,hint:false};let source=m==='riddle'?riddles:bank;current=shuffle(m==='category'?source.filter(q=>q[0]===activeCategory):source).slice(0,m==='million'?15:m==='speed'?10:12);if(m==='truefalse')current=current.map(q=>[q[0],q[1],[q[2][q[3]],'غير ذلك'],0]);if(m==='riddle')current=current.map(q=>['ألغاز',q[0],q[1],q[3]]);document.getElementById('modeName').textContent=({million:'من سيربح المليون',category:'تحدّي المجال: '+activeCategory,speed:'تحدّي السرعة',truefalse:'صح أم خطأ',riddle:'ألغاز وذكاء'})[m];document.getElementById('fifty').disabled=false;document.getElementById('skip').disabled=false;document.getElementById('hint').disabled=false;show('game');renderQuestion()}
+function renderQuestion(){if(idx>=current.length){finish(true);return}let q=current[idx];document.getElementById('qcount').textContent='السؤال '+(idx+1)+' من '+current.length;document.getElementById('bar').style.width=(idx/current.length*100)+'%';document.getElementById('category').textContent=q[0];document.getElementById('prize').textContent='الجائزة: '+(prizes[Math.min(idx,14)]).toLocaleString('en-US');document.getElementById('question').textContent=q[1];document.getElementById('answers').innerHTML=q[2].map((a,i)=>'<button class="answer" data-i="'+i+'" onclick="answer('+i+')"><b>'+['أ','ب','ج','د'][i]+'.</b> '+a+'</button>').join('');document.getElementById('ladder').innerHTML=Array.from({length:15},(_,i)=>'<div class="step '+(i===idx?'on':i<idx?'safe':'')+'">'+(i+1)+'</div>').join('');if(mode==='speed'){seconds=15;document.getElementById('qcount').textContent+=' · '+seconds+' ثانية';clearInterval(timer);timer=setInterval(()=>{seconds--;document.getElementById('qcount').textContent='السؤال '+(idx+1)+' من '+current.length+' · '+seconds+' ثانية';if(seconds<=0){clearInterval(timer);finish(false)}},1000)}}
+function answer(i){clearInterval(timer);let q=current[idx],buttons=[...document.querySelectorAll('.answer')];buttons.forEach(b=>b.disabled=true);if(i===q[3]){buttons[i].classList.add('correct');correct++;state.wins++;let gain=mode==='million'?prizes[Math.min(idx,14)]:50;state.coins+=gain;state.best=Math.max(state.best,gain);setTimeout(()=>{idx++;if(idx>=current.length)finish(true);else renderQuestion()},700)}else{buttons[i].classList.add('wrong');buttons[q[3]]?.classList.add('correct');setTimeout(()=>finish(false),1000)}save()}
+function finish(completed){clearInterval(timer);state.played++;if(correct>=5){state.level=Math.max(state.level,Math.floor(state.wins/10)+1);if(!state.ach.includes('smart'))state.ach.push('smart')}let earned=correct*20;if(mode!=='million')state.coins+=earned;if(correct===current.length&&!state.ach.includes('perfect'))state.ach.push('perfect');save();document.getElementById('resultIcon').textContent=completed?'👑':'🏅';document.getElementById('resultTitle').textContent=completed?'مبروك! أنهيت التحدّي':'انتهت الجولة';document.getElementById('resultText').textContent='أجبت إجابة صحيحة عن '+correct+' من '+current.length+' سؤال. استمر في التقدم لتفتح مستويات أصعب.';document.getElementById('resultCorrect').textContent=correct+'/'+current.length;document.getElementById('resultCoins').textContent=earned;document.getElementById('resultLevel').textContent=state.level;show('result')}
+function useFifty(){if(used.fifty)return;let q=current[idx],wrong=[0,1,2,3].filter(x=>x!==q[3]).slice(0,2);wrong.forEach(i=>{let b=document.querySelector('[data-i="'+i+'"]');if(b)b.style.visibility='hidden'});used.fifty=true;document.getElementById('fifty').disabled=true;toast('تم حذف إجابتين')}
+function useSkip(){if(used.skip)return;used.skip=true;document.getElementById('skip').disabled=true;toast('تم تخطي السؤال');idx++;renderQuestion()}
+function useHint(){if(used.hint)return;used.hint=true;document.getElementById('hint').disabled=true;let q=current[idx];toast('تلميح: الإجابة الصحيحة تبدأ بحرف '+q[2][q[3]][0])}
+function openShop(){let items=[['fifty','حذف إجابتين','يساعدك على تضييق الاختيارات',100],['skip','تخطي سؤال','انتقل للسؤال التالي',120],['hint','تلميح ذكي','يكشف لك أول حرف من الإجابة',80]];document.getElementById('shopCoins').textContent=state.coins;document.getElementById('shopList').innerHTML=items.map(x=>'<div class="listrow"><div><b>'+x[1]+'</b><div class="muted" style="font-size:11px">'+x[2]+'</div></div><button class="tool" onclick="buy(\''+x[0]+'\','+x[3]+')">'+x[3]+' ◈</button></div>').join('');show('shop')}
+function buy(k,c){if(state.coins<c){toast('رصيدك لا يكفي');return}state.coins-=c;state.owned[k]=(state.owned[k]||0)+1;save();document.getElementById('shopCoins').textContent=state.coins;toast('تمت الإضافة إلى مهاراتك')}
+function openAchievements(){let a=[['smart','🧠','عقل لامع','أجب عن 5 أسئلة صحيحة في جولة'],['perfect','👑','العلامة الكاملة','أنهِ جولة دون أخطاء']];document.getElementById('achList').innerHTML=a.map(x=>'<div class="listrow"><span>'+x[1]+' <b>'+x[2]+'</b><div class="muted" style="font-size:11px">'+x[3]+'</div></span><b style="color:'+(state.ach.includes(x[0])?'#65e2b5':'#8992b3')+'">'+(state.ach.includes(x[0])?'مكتمل':'مغلق')+'</b></div>').join('');show('achievements')}
+function openProgress(){document.getElementById('progressList').innerHTML=Array.from({length:20},(_,i)=>'<div class="listrow"><b>المستوى '+(i+1)+'</b><span class="muted">'+(i<state.level?'✓ مفتوح':i===state.level?'المستوى الحالي':'🔒 مغلق')+'</span></div>').join('');show('progress')}
+updateTop();if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+</script></body></html>
