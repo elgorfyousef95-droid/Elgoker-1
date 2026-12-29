@@ -5,8 +5,8 @@
   "dir": "rtl",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#071321",
-  "theme_color": "#0b1b2d",
+  "background_color": "#081321",
+  "theme_color": "#10182f",
   "description": "لعبة ألغاز عربية تعمل دون إنترنت وتحفظ تقدمك على جهازك",
   "icons": [
     {
