@@ -254,6 +254,30 @@ body:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradi
 @media(min-width:600px){.home-worlds{grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:10px}.home-world{padding:12px;border-radius:16px}.home-world b{font-size:13px}.home-world small{font-size:9px}.home-world i{font-size:9px}.home-fixed{gap:12px}.home-progress{padding:10px 14px}.home-dock{flex-basis:52px}}
 @media(max-height:650px){.app{padding-top:5px}.top{flex-basis:40px;min-height:40px}.top-logo{width:32px;height:32px}.home-fixed{gap:5px}.home-mark{width:32px;height:32px}.home-worlds{gap:5px}.home-world{padding:4px 8px}.home-world b{font-size:10px}.home-world small{font-size:7px}.home-dock{flex-basis:40px}}
 
+
+/* Princess adventure map */
+.adventure-home{height:100%;min-height:0;display:flex;flex-direction:column;overflow:hidden;background:#20a5b4;border:1px solid #74d3d5;border-radius:22px;box-shadow:0 18px 45px #0007;color:#fff}
+.map-top{height:62px;flex:0 0 62px;display:flex;align-items:center;gap:12px;padding:8px 13px;background:linear-gradient(180deg,#087d91,#119bad);border-bottom:2px solid #75d5d2}
+.map-brand{display:flex;align-items:center;gap:8px;margin-left:auto}.map-brand>span{width:39px;height:39px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(#fff0a6,#d49a32);border:3px solid #fff8d5;color:#76501b;font-size:24px;font-weight:900;box-shadow:0 3px 0 #81551e}
+.map-brand b{display:block;font-size:17px;color:#fff}.map-brand small{display:block;font-size:9px;color:#d8ffff;margin-top:2px}
+.map-wallet{background:linear-gradient(#fff2a1,#d99b2c);border:2px solid #fff4c4;border-radius:20px;padding:7px 12px;color:#604318;font-weight:900;box-shadow:0 3px 0 #8a5d1d}
+.map-settings{width:40px;height:40px;border-radius:50%;border:3px solid #fff5c8;background:linear-gradient(#ffdc6d,#d88b1d);color:#704515;font-size:22px;box-shadow:0 3px 0 #85551d}
+.map-intro{height:50px;flex:0 0 50px;display:flex;align-items:center;justify-content:space-between;padding:6px 13px;background:#087f91;color:#fff}
+.map-intro b{display:block;font-size:13px}.map-intro small{display:block;font-size:9px;color:#c8f6f3;margin-top:3px}.map-intro button{border:1px solid #fff8b4;border-radius:18px;padding:7px 11px;background:linear-gradient(#ffe98c,#e6a52e);color:#674415;font-weight:bold;font-size:10px}
+.adventure-map{position:relative;flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;scrollbar-color:#d4a64b #168c9d;background:linear-gradient(180deg,#1aa5b4,#087b91)}
+.map-scenery{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(ellipse at 22% 8%,#b8f4e844 0 2px,transparent 3px),radial-gradient(ellipse at 78% 21%,#b8f4e844 0 2px,transparent 3px),radial-gradient(ellipse at 32% 49%,#b8f4e844 0 2px,transparent 3px),radial-gradient(ellipse at 83% 72%,#b8f4e844 0 2px,transparent 3px),repeating-radial-gradient(ellipse at 50% 50%,transparent 0 30px,#a9e8e51a 31px 33px,transparent 34px 75px)}
+.map-levels{position:relative;min-height:100%;padding:22px 0 45px}
+.map-level{position:relative;height:68px;display:flex;align-items:center;width:100%}
+.map-level:nth-child(6n+1){justify-content:flex-start;padding-right:16%}.map-level:nth-child(6n+2){justify-content:flex-start;padding-right:37%}.map-level:nth-child(6n+3){justify-content:flex-end;padding-left:25%}.map-level:nth-child(6n+4){justify-content:flex-end;padding-left:13%}.map-level:nth-child(6n+5){justify-content:flex-start;padding-right:29%}.map-level:nth-child(6n){justify-content:flex-start;padding-right:8%}
+.map-node{position:relative;width:48px;height:48px;border-radius:50%;border:3px solid #e9f8db;background:linear-gradient(145deg,#8fe45d,#269d36 65%,#16732b);box-shadow:0 4px 0 #125a2b,0 6px 10px #003d4a88,inset 0 2px 3px #ffffffa8;color:#fff;font-weight:900;font-size:16px;text-shadow:0 2px 2px #24562b;display:grid;place-items:center}
+.map-node.current{background:linear-gradient(145deg,#ffe78c,#e6a322 65%,#b56a16);border-color:#fff5c8;box-shadow:0 4px 0 #895216,0 0 0 5px #fff5a944,0 7px 13px #003d4a99}
+.map-node.done{background:linear-gradient(145deg,#79e6e1,#079b9b 65%,#087177);box-shadow:0 4px 0 #07565d,0 6px 10px #003d4a88}
+.map-node.locked{background:linear-gradient(145deg,#a7a8b5,#666d7d 65%,#444b5b);border-color:#d4d7e1;opacity:.8}
+.map-node:disabled{cursor:default}.map-node:not(:disabled):active{transform:scale(.92)}
+.map-node-label{position:absolute;top:50%;transform:translateY(-50%);font-size:9px;color:#fff;text-shadow:0 1px 3px #00434c;white-space:nowrap}.map-level:nth-child(odd) .map-node-label{right:55px}.map-level:nth-child(even) .map-node-label{left:55px}
+.map-dock{height:58px;flex:0 0 58px;display:flex;justify-content:space-around;align-items:center;background:linear-gradient(#087d91,#056879);border-top:2px solid #6ed2d1;padding-bottom:env(safe-area-inset-bottom)}
+.map-dock button{display:flex;flex-direction:column;align-items:center;gap:2px;border:0;background:transparent;color:#fff;font-size:9px}.map-dock span{font-size:19px;color:#ffe28a}.map-dock b{font-size:9px}
+@media(min-width:700px){.adventure-home{max-width:620px;margin:0 auto;width:100%}.map-level:nth-child(6n+1){padding-right:20%}.map-level:nth-child(6n+2){padding-right:40%}.map-level:nth-child(6n+3){padding-left:30%}}
 </style>
 </head>
 <body>
@@ -262,27 +286,15 @@ body:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradi
 <main class="app">
 <header class="top"><div class="brand"><img class="top-logo" src="./file_000000001e6092108060a1bac8bf16dc.png" alt=""><div><h1>الأميرة</h1><small>عالم الألغاز والمغامرات والتحقيق</small></div></div><div class="top-actions"><button class="top-action" onclick="openSettings()" aria-label="الإعدادات">⚙ <span>الإعدادات</span></button><button class="sound" id="sound" aria-label="الصوت" onclick="toggleSound()">♫</button></div></header>
 <section class="screen active" id="home">
- <div class="home-fixed">
-  <div class="home-welcome"><div class="home-title"><span class="home-mark">أ</span><div><b>الأميرة</b><small>عالم الألغاز والتحديات</small></div></div><button class="home-random" onclick="startDaily()">تحدي سريع <b>✦</b></button></div>
-  <div class="home-progress"><span>تقدمك <b id="rankName">مستكشف جديد</b></span><span><b id="solvedStat">0</b> لغز محلول · <b id="coinsHome">0</b> عملة</span></div>
-  <div class="home-world-heading"><b>اختار عالمك</b><small>10 عوالم · مراحل متجددة</small></div>
-  <div class="home-worlds">
-   <button class="home-world world-logic" onclick="openStages('logic')"><i>01</i><b>منطق واستنتاج</b><small id="logicCount">ألغاز</small></button>
-   <button class="home-world world-observe" onclick="openStages('observe')"><i>02</i><b>ملاحظة وتركيز</b><small id="observeCount">ألغاز</small></button>
-   <button class="home-world world-numbers" onclick="openStages('numbers')"><i>03</i><b>ذكاء وأرقام</b><small id="numbersCount">ألغاز</small></button>
-   <button class="home-world world-words" onclick="openStages('words')"><i>04</i><b>لغة وربط</b><small id="wordsCount">ألغاز</small></button>
-   <button class="home-world world-knowledge" onclick="openStages('knowledge')"><i>05</i><b>معلومات عامة</b><small id="knowledgeCount">ألغاز</small></button>
-   <button class="home-world world-science" onclick="openStages('science')"><i>06</i><b>علوم واكتشاف</b><small id="scienceCount">ألغاز</small></button>
-   <button class="home-world world-history" onclick="openStages('history')"><i>07</i><b>تاريخ وحضارات</b><small id="historyCount">ألغاز</small></button>
-   <button class="home-world world-geography" onclick="openStages('geography')"><i>08</i><b>جغرافيا العالم</b><small id="geographyCount">ألغاز</small></button>
-   <button class="home-world world-famous" onclick="openStages('famous')"><i>09</i><b>شخصيات وفن</b><small id="famousCount">ألغاز</small></button>
-   <button class="home-world world-adventure" onclick="openStages('adventure')"><i>10</i><b>مغامرات</b><small id="adventureCount">ألغاز</small></button>
-  </div>
-  <nav class="home-dock">
-   <button onclick="showCases()"><span>▤</span><b>القضايا</b></button>
-   <button onclick="openShop()"><span>◇</span><b>المتجر</b></button>
-   <button onclick="openSettings()"><span>⚙</span><b>الإعدادات</b></button>
-  </nav>
+ <div class="adventure-home">
+  <header class="map-top">
+   <div class="map-brand"><span>أ</span><div><b>الأميرة</b><small>رحلة الألغاز الكبرى</small></div></div>
+   <div class="map-wallet"><b id="coinsHome">0</b> ◈</div>
+   <button class="map-settings" onclick="openSettings()" aria-label="الإعدادات">⚙</button>
+  </header>
+  <div class="map-intro"><div><b>خريطة المغامرة</b><small><span id="solvedStat">0</span> مرحلة مكتملة · <span id="mapTotal">128</span> مرحلة</small></div><button onclick="startDaily()">تحدي سريع ✦</button></div>
+  <div class="adventure-map" id="adventureMap"><div class="map-scenery"></div><div class="map-route" id="mapRoute"></div><div class="map-levels" id="mapLevels"></div></div>
+  <nav class="map-dock"><button onclick="showCases()"><span>▤</span><b>القضايا</b></button><button onclick="openShop()"><span>◇</span><b>المتجر</b></button><button onclick="openSettings()"><span>⚙</span><b>الإعدادات</b></button></nav>
  </div>
 </section>
 
@@ -324,7 +336,7 @@ function refreshStats(){
 }
 function show(id,push=true){if(push&&historyStack[historyStack.length-1]!==id)historyStack.push(id);document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));$(id).classList.add('active');window.scrollTo({top:0,behavior:'instant'})}
 function goBack(){if(historyStack.length>1)historyStack.pop();const id=historyStack[historyStack.length-1]||'home';document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));$(id).classList.add('active');window.scrollTo(0,0)}
-function goHome(){historyStack=['home'];show('home',false);refreshStats()}
+function goHome(){historyStack=['home'];show('home',false);refreshStats();openStages()}
 function toast(s){$('toast').textContent=s;$('toast').style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>$('toast').style.display='none',2300)}
 function shuffle(a){let x=[...a];for(let i=x.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]]}return x}
 function startDaily(){if(!window.PUZZLES||!PUZZLES.length){toast('الألغاز غير متاحة الآن');return}activePool=[PUZZLES[Math.floor(Math.random()*PUZZLES.length)]];sessionIndex=0;historyStack=['home'];show('game');renderPuzzle()}
@@ -340,9 +352,9 @@ function beep(f){if(!sound)return;try{const C=window.AudioContext||window.webkit
 const WORLD_NAMES={logic:'منطق واستنتاج',observe:'ملاحظة وتركيز',numbers:'ذكاء وأرقام',words:'لغة وربط',knowledge:'معلومات عامة',science:'علوم واكتشاف',history:'تاريخ وحضارات',geography:'جغرافيا العالم',famous:'شخصيات وفن',adventure:'مغامرات وتحديات'};
 let activeWorld='logic',activeStage=0;
 function worldStages(cat){const list=(window.PUZZLES||[]).filter(p=>p.category===cat);return Array.from({length:Math.ceil(list.length/5)},(_,i)=>list.slice(i*5,(i+1)*5))}
-function openStages(cat){activeWorld=cat;const stages=worldStages(cat);$('stagesTitle').textContent=WORLD_NAMES[cat]||'مراحل العالم';$('stagesInfo').textContent=stages.length+' مراحل في بنك الألغاز الحالي، وكل مرحلة تضم حتى خمسة أجزاء.';const done=state.stageDone||{};const unlocked=done[cat]||1;$('stageGrid').innerHTML=stages.map((s,i)=>{const passed=!!done[cat+'_done_'+i],open=i<unlocked;return '<button class="stage-tile '+(passed?'done ':'')+(!open?'locked':'')+'" '+(open?'onclick="playStage('+i+')"':'disabled')+'><small>'+(passed?'مكتملة':open?'متاحة':'مغلقة')+'</small><b>المرحلة '+(i+1)+'</b><small>'+s.length+' أجزاء</small></button>'}).join('');historyStack=['home'];show('stages')}
-function playStage(i){const done=state.stageDone||{};if(i>(done[activeWorld]||1)-1)return;const stages=worldStages(activeWorld);if(!stages[i])return;activeStage=i;activePool=shuffle(stages[i]);sessionIndex=0;historyStack=['home','stages'];show('game');renderPuzzle()}
-function finishStage(){state.stageDone=state.stageDone||{};state.stageDone[activeWorld+'_done_'+activeStage]=true;state.stageDone[activeWorld]=Math.max(state.stageDone[activeWorld]||1,activeStage+2);save();toast('أحسنت! تم فتح المرحلة التالية.')}
+function openStages(){const all=window.PUZZLES||[];const done=state.stageDone||{};const unlocked=Math.max(1,done.linear||1);$('mapTotal').textContent=all.length;$('solvedStat').textContent=Math.min(unlocked-1,state.solved.length);$('mapLevels').innerHTML=all.map((p,i)=>{const open=i<unlocked,passed=i<unlocked-1;const cls=passed?'done':open?'current':'locked';return '<div class="map-level"><button class="map-node '+cls+'" '+(open?'onclick="playStage('+i+')"':'disabled')+' aria-label="المرحلة '+(i+1)+'">'+(passed?'✓':i+1)+'</button><span class="map-node-label">'+(passed?'مكتملة':open?'ابدأ المرحلة':'مقفولة')+'</span></div>'}).join('');historyStack=['home'];show('home',false);const map=$('adventureMap');if(map)map.scrollTop=Math.max(0,(unlocked-1)*68-160)}
+function playStage(i){const all=window.PUZZLES||[];const unlocked=Math.max(1,(state.stageDone||{}).linear||1);if(i>=unlocked||!all[i])return;activeWorld='linear';activeStage=i;activePool=[all[i]];sessionIndex=0;historyStack=['home'];show('game');renderPuzzle()}
+function finishStage(){state.stageDone=state.stageDone||{};state.stageDone.linear=Math.max(state.stageDone.linear||1,activeStage+2);save();toast('أحسنت! تم فتح المرحلة التالية.');}
 const CASES=[
 {id:'c1',title:'اختفاء المخطوطة',type:'ملف ممتلكات مفقودة',scene:'اختفت مخطوطة نادرة من غرفة أرشيف مغلقة. لم يظهر كسر في الباب، لكن سجل الدخول يوضح أن ثلاثة أشخاص امتلكوا صلاحية الدخول خلال اليوم.',facts:['لا توجد آثار اقتحام على الباب أو النافذة.','سجل الدخول يثبت دخول ثلاثة أشخاص، لكنه لا يثبت ما فعله أي منهم.','ظهر غبار ممسوح حديثًا قرب خزانة جانبية.'],evidence:['صورة للخزانة قبل الواقعة وبعدها.','سجل إلكتروني يحدد أوقات الدخول فقط.','لا توجد بصمات موثقة أو شاهد رأى أخذ المخطوطة.'],prosecution:'قد يكون أحد أصحاب صلاحية الدخول أخفى المخطوطة داخل الخزانة.',defense:'مجرد امتلاك صلاحية الدخول لا يثبت السرقة، والغبار قرينة تحتاج إلى فحص فني وربطها بشخص محدد.',question:'ما التقييم الأقوى للأدلة الحالية؟',choices:['إدانة أول شخص دخل الغرفة','إدانة كل من لديه صلاحية','الأدلة تبرر التحقيق لكنها لا تكفي وحدها للإدانة','اعتبار الواقعة مستحيلة'],answer:2,why:'سجل الدخول يثبت فرصة الوصول لا ارتكاب الفعل. يلزم ربط الدليل المادي بشخص بعينه واستبعاد التفسيرات البديلة.',principle:'التمييز بين الاشتباه والدليل، وعدم اعتبار فرصة ارتكاب الفعل دليلًا كافيًا وحدها.'},
 {id:'c2',title:'رسالة منتصف الليل',type:'بلاغ تهديد إلكتروني',scene:'وصلت رسالة تهديد إلى موظف عبر حساب مجهول. الرسالة تتضمن معلومة داخلية لا يعرفها عادة إلا فريق العمل، لكن عنوان الاتصال الظاهر لا يكشف هوية صاحبه.',facts:['الحساب أُنشئ حديثًا باسم مستعار.','المعلومة الداخلية كانت متاحة لخمسة موظفين.','عنوان الاتصال الظاهر قد يتغير أو يُستخدم عبر وسيط.'],evidence:['نسخة محفوظة من الرسالة مع وقت الاستلام.','قائمة الأشخاص الذين أمكنهم الاطلاع على المعلومة.','لا يوجد تقرير فني يربط الحساب بجهاز محدد.'],prosecution:'قد يكون شخص مطلع على المعلومة قد أنشأ الحساب لإرسال التهديد.',defense:'المعرفة بالمعلومة لا تحصر المرسل في شخص واحد، والاسم المستعار لا يثبت هوية المستخدم.',question:'ما الخطوة الأكثر مهنية قبل نسبة الرسالة لمتهم؟',choices:['اتهام الموظف الذي اختلف مع الضحية','طلب فحص رقمي موثق وربط الحساب بقرائن مستقلة','اعتبار الاسم الظاهر هوية حقيقية','نشر الرسالة على الإنترنت'],answer:1,why:'يلزم حفظ الدليل الرقمي وسلامة مصدره ثم فحصه وربطه بقرائن مستقلة؛ لا تكفي الأسماء المستعارة أو الدوافع المفترضة.',principle:'سلامة الدليل الرقمي وسلسلة حفظه، وعدم الخلط بين الدافع والإثبات.'},
