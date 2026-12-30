@@ -326,12 +326,14 @@ async function checkForUpdate(manual=false){const el=$('updateStatus');if(el)el.
 function load(){try{return Object.assign({index:0,solved:[],score:0,coins:0,streak:0,hints:0,skips:0},JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){return{index:0,solved:[],score:0,coins:0,streak:0,hints:0,skips:0}}}
 function save(){localStorage.setItem(KEY,JSON.stringify(state));refreshStats()}
 function refreshStats(){
- $('solvedStat').textContent=state.solved.length;$('streakStat').textContent=state.streak;$('scoreHome').textContent=state.score;$('coinsHome').textContent=state.coins||0;$('scoreLabel').textContent='النقاط '+state.score;
+ const put=(id,value)=>{const el=$(id);if(el)el.textContent=value};
+ put('solvedStat',state.solved.length);put('streakStat',state.streak);put('scoreHome',state.score);put('coinsHome',state.coins||0);put('scoreLabel','النقاط '+state.score);
  const all=window.PUZZLES||[],total=all.length,done=state.solved.length,percent=total?Math.min(100,Math.round(done/total*100)):0;
- if($('homeQuestionCount'))$('homeQuestionCount').textContent=total;
- if($('progressPercent'))$('progressPercent').textContent=percent+'%';
- if($('progressCaption'))$('progressCaption').textContent=done?'أنهيت '+done+' من '+total+' لغزًا. استمر في التقدم!':'ابدأ أول لغز لتسجل تقدمك.';
- if($('rankName'))$('rankName').textContent=state.score>=500?'خبير الألغاز':state.score>=200?'مفكر بارع':state.score>=50?'باحث ذكي':'◆ مستكشف جديد';
+ put('homeQuestionCount',total);put('progressPercent',percent+'%');
+ put('progressCaption',done?'أنهيت '+done+' من '+total+' لغزًا. استمر في التقدم!':'ابدأ أول لغز لتسجل تقدمك.');
+ put('rankName',state.score>=500?'خبير الألغاز':state.score>=200?'مفكر بارع':state.score>=50?'باحث ذكي':'مستكشف جديد');
+ put('mapTotal',total);
+ if($('mapLevels')){const unlocked=Math.max(1,(state.stageDone||{}).linear||1);put('solvedStat',Math.min(unlocked-1,total));}
  ['logic','observe','numbers','words','knowledge','science','history','geography','famous','adventure'].forEach(cat=>{const count=all.filter(p=>p.category===cat).length,solved=all.filter(p=>p.category===cat&&state.solved.includes(p.id)).length;const el=$(cat+'Count'),bar=$(cat+'Progress');if(el)el.textContent=count+' لغز';if(bar)bar.style.width=(count?solved/count*100:0)+'%'});
 }
 function show(id,push=true){if(push&&historyStack[historyStack.length-1]!==id)historyStack.push(id);document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));$(id).classList.add('active');window.scrollTo({top:0,behavior:'instant'})}
@@ -374,6 +376,6 @@ async function clearTemporary(){try{if(!('caches'in window))throw 0;for(const k 
 function resetGame(){if(!confirm('سيتم حذف تقدمك وعملاتك ومخزونك وفتح اللعبة من البداية. هل تريد المتابعة؟'))return;state={index:0,solved:[],score:0,coins:0,streak:0,hints:0,skips:0,stageDone:{},caseDone:[],inventory:{hints:0,skips:0}};localStorage.setItem(KEY,JSON.stringify(state));refreshStats();toast('بدأت اللعبة من الصفر.');goHome()}
 async function deleteAllData(){if(!confirm('تأكيد نهائي: حذف كل بيانات اللعبة المحفوظة على هذا الجهاز؟'))return;try{localStorage.removeItem(KEY);localStorage.removeItem(OPTIONS_KEY);if('caches'in window)for(const k of await caches.keys())await caches.delete(k);state={index:0,solved:[],score:0,coins:0,streak:0,hints:0,skips:0};refreshStats();toast('تم حذف بيانات التقدم والملفات المؤقتة.');goHome()}catch(e){toast('لم يكتمل الحذف. جرّب إعدادات المتصفح.')}}
 
-window.addEventListener('popstate',()=>{goBack()});history.pushState({screen:'home'},'','#home');window.addEventListener('load',()=>{setTimeout(()=>$('intro').classList.add('hide'),2200);refreshStats();syncOptions();if('serviceWorker'in navigator){let hadController=!!navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(hadController&&!sessionStorage.getItem('alghaz-update-reload'))showUpdateNotice('تم تنزيل تحديث جديد للعبة. أعد فتحها لتطبيق الإصدار الأحدث.');hadController=true});navigator.serviceWorker.register('./sw.js').then(reg=>{setTimeout(()=>checkForUpdate(false),900);reg.addEventListener('updatefound',()=>{const worker=reg.installing;if(worker)worker.addEventListener('statechange',()=>{if(worker.state==='installed'&&navigator.serviceWorker.controller)showUpdateNotice('اكتمل تنزيل تحديث جديد. يمكنك تطبيقه الآن.')})})}).catch(()=>{})}});
+window.addEventListener('popstate',()=>{goBack()});history.pushState({screen:'home'},'','#home');window.addEventListener('load',()=>{setTimeout(()=>$('intro').classList.add('hide'),2200);refreshStats();openStages();syncOptions();if('serviceWorker'in navigator){let hadController=!!navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(hadController&&!sessionStorage.getItem('alghaz-update-reload'))showUpdateNotice('تم تنزيل تحديث جديد للعبة. أعد فتحها لتطبيق الإصدار الأحدث.');hadController=true});navigator.serviceWorker.register('./sw.js').then(reg=>{setTimeout(()=>checkForUpdate(false),900);reg.addEventListener('updatefound',()=>{const worker=reg.installing;if(worker)worker.addEventListener('statechange',()=>{if(worker.state==='installed'&&navigator.serviceWorker.controller)showUpdateNotice('اكتمل تنزيل تحديث جديد. يمكنك تطبيقه الآن.')})})}).catch(()=>{})}});
 </script>
 </body></html>
