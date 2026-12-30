@@ -1,9 +1,9 @@
-const CACHE='alghaz-offline-v7';
+const CACHE='alghaz-offline-v8';
 const FILES=['./','./index.html','./manifest.webmanifest','./icon.svg','./puzzles.js','./assets/ancient-puzzle-world.svg'];
 const REMOTE_IMAGES=["https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=2200&q=90","https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=85","https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=800&q=85","https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=800&q=85","https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=800&q=85","https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=85","https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=2000&q=88","https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=2000&q=88","https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=700&q=80","https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=700&q=80","https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=700&q=80","https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=80","https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1800&q=85","https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1800&q=85","https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=2000&q=88","https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1800&q=85"];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(CACHE);
- await cache.addAll(FILES);
+ await Promise.all(FILES.map(async path=>{try{const response=await fetch(path);if(response.ok)await cache.put(path,response)}catch(error){}}));
  await Promise.allSettled(REMOTE_IMAGES.map(async url=>{
   const response=await fetch(url,{mode:'cors'});
   if(response.ok) await cache.put(url,response);
