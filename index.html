@@ -61,30 +61,27 @@ body:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradi
 <main class="app">
 <header class="top"><div class="brand"><div class="brandmark"><svg viewBox="0 0 40 40" fill="none"><path d="M5 12 12 18 20 6 28 18 35 12 31 32H9L5 12Z" stroke="#172239" stroke-width="2.5" stroke-linejoin="round"/><path d="M10 35H30" stroke="#172239" stroke-width="2.5" stroke-linecap="round"/></svg></div><div><h1>ألغاز</h1><small>تحدي العقل • العب في أي وقت</small></div></div><button class="sound" id="sound" aria-label="الصوت" onclick="toggleSound()">♫</button></header>
 <section class="screen active" id="home">
-<div class="home-banner">
- <div class="banner-shade"></div>
- <div class="home-topline"><span class="season-tag">الموسم الأول · رحلة العقل</span><span class="live-dot">تحدّاك يبدأ الآن</span></div>
- <div class="home-intro"><p class="eyebrow">مرحبًا بك في عالم ألغاز</p><h2>مش كل سؤال<br><em>إجابته سهلة.</em></h2><p>راقب التفاصيل، اربط الأدلة، وفكّر بطريقة مختلفة. كل مرحلة اختبار جديد لعقلك.</p><button class="primary" onclick="startGame()">ابدأ المغامرة <span>←</span></button></div>
- <div class="banner-caption"><span>01 / 800</span><span>اكتشف ما وراء السؤال</span></div>
-</div>
+<div class="home-stage"><div class="stage-photo"></div><div class="stage-shade"></div>
+ <div class="stage-nav"><div class="wordmark"><b>أَلْغَاز</b><small>عالم التحدي والتفكير</small></div><span class="stage-status">● مغامرتك تبدأ الآن</span></div>
+ <div class="stage-copy"><span class="stage-kicker">تحدي العقل · الموسم الأول</span><h2>فكّر أبعد.<br><em>اكتشف أكثر.</em></h2><p>كل لغز حكاية صغيرة، وكل إجابة تفتح لك مستوى جديدًا. اختبر ملاحظتك وذكاءك واكتشف إلى أي مدى يصل تفكيرك.</p><div class="stage-actions"><button class="primary" onclick="startGame()">ابدأ رحلتك ←</button><button class="stage-secondary" onclick="startDaily()">تحدي عشوائي اليوم ✦</button></div></div>
+ <div class="stage-bottom"><span>رحلة من التفكير إلى الاكتشاف</span><span><b id="homeQuestionCount">73</b> لغز متاح</span></div></div>
 <div class="home-dashboard">
- <div class="welcome-line"><div><span class="section-kicker">لوحة اللاعب</span><h3>رحلتك مستمرة</h3></div><div class="rank-chip">مستكشف مبتدئ</div></div>
+ <div class="dashboard-heading"><div><span class="section-kicker">مساحتك الخاصة</span><h3>أهلاً بك في رحلتك</h3><p>تقدمك محفوظ على جهازك تلقائيًا.</p></div><div class="rank-chip" id="rankName">◆ مستكشف جديد</div></div>
  <div class="stats">
-  <div class="stat"><b id="solvedStat">0</b><small>ألغاز محلولة</small></div>
-  <div class="stat"><b id="streakStat">0</b><small>إجابات صحيحة</small></div>
-  <div class="stat"><b id="scoreHome">0</b><small>نقاطك</small></div>
-  <div class="stat"><b id="coinsHome">0</b><small>عملات ذهبية</small></div>
+  <div class="stat"><span class="stat-symbol">✓</span><div><b id="solvedStat">0</b><small>ألغاز محلولة</small></div></div>
+  <div class="stat"><span class="stat-symbol">✧</span><div><b id="scoreHome">0</b><small>نقاط الذكاء</small></div></div>
+  <div class="stat"><span class="stat-symbol">◈</span><div><b id="coinsHome">0</b><small>عملات ذهبية</small></div></div>
+  <div class="stat"><span class="stat-symbol">↗</span><div><b id="streakStat">0</b><small>إجابات متتالية</small></div></div>
  </div>
- <div class="section-heading"><div><span class="section-kicker">اختر طريقك</span><h3>عوالم التحدي</h3></div><span class="small-muted">تدرّج في الصعوبة</span></div>
+ <div class="section-heading"><div><span class="section-kicker">اختر مغامرتك</span><h3>عوالم الألغاز</h3><p>أربع طرق مختلفة لاختبار عقلك</p></div><span class="small-muted">ابدأ من أي عالم</span></div>
  <div class="world-grid">
-  <button class="world-card world-logic" onclick="startGame('logic')"><span class="world-no">01</span><span class="world-icon">◇</span><b>منطق واستنتاج</b><small>حلّل المعطيات واكتشف النتيجة</small><i>ابدأ التحدي ←</i></button>
-  <button class="world-card world-observe" onclick="startGame('observe')"><span class="world-no">02</span><span class="world-icon">◉</span><b>ملاحظة وتركيز</b><small>انتبه للتفاصيل التي لا يراها الجميع</small><i>ابدأ التحدي ←</i></button>
-  <button class="world-card world-numbers" onclick="startGame('numbers')"><span class="world-no">03</span><span class="world-icon">＋</span><b>ذكاء وأرقام</b><small>أنماط ومسائل تحتاج تفكيرًا</small><i>ابدأ التحدي ←</i></button>
-  <button class="world-card world-words" onclick="startGame('words')"><span class="world-no">04</span><span class="world-icon">✧</span><b>لغة وربط</b><small>معاني وعلاقات وأفكار ذكية</small><i>ابدأ التحدي ←</i></button>
+  <button class="world-card world-logic" onclick="startGame('logic')"><span class="world-top"><b>01</b><span id="logicCount">—</span></span><span class="world-icon">⌘</span><strong>منطق واستنتاج</strong><small>حلّل الأدلة واربط التفاصيل لتصل للحقيقة.</small><span class="world-progress"><i id="logicProgress"></i></span><span class="world-foot">ادخل العالم <b>←</b></span></button>
+  <button class="world-card world-observe" onclick="startGame('observe')"><span class="world-top"><b>02</b><span id="observeCount">—</span></span><span class="world-icon">◉</span><strong>ملاحظة وتركيز</strong><small>اكتشف التفاصيل الصغيرة التي قد تغيّر كل شيء.</small><span class="world-progress"><i id="observeProgress"></i></span><span class="world-foot">ادخل العالم <b>←</b></span></button>
+  <button class="world-card world-numbers" onclick="startGame('numbers')"><span class="world-top"><b>03</b><span id="numbersCount">—</span></span><span class="world-icon">∑</span><strong>ذكاء وأرقام</strong><small>أنماط ومسائل تحتاج إلى عقل حاضر.</small><span class="world-progress"><i id="numbersProgress"></i></span><span class="world-foot">ادخل العالم <b>←</b></span></button>
+  <button class="world-card world-words" onclick="startGame('words')"><span class="world-top"><b>04</b><span id="wordsCount">—</span></span><span class="world-icon">文</span><strong>لغة وربط</strong><small>معاني وعلاقات وأفكار تختبر سرعة البديهة.</small><span class="world-progress"><i id="wordsProgress"></i></span><span class="world-foot">ادخل العالم <b>←</b></span></button>
  </div>
- <div class="continue-panel"><div><span class="section-kicker">جاهز للجولة التالية؟</span><h3>كل محاولة تقرّبك من الحل</h3><p>تقدمك محفوظ على جهازك تلقائيًا.</p></div><button class="continue-button" onclick="startGame()">تابع اللعب ←</button></div>
-</div>
-</section>
+ <div class="home-lower"><div class="daily-panel"><div class="daily-copy"><span class="section-kicker">فرصة جديدة كل مرة</span><h3>هل أنت مستعد للتحدي؟</h3><p>اختبر نفسك بسؤال عشوائي من جميع العوالم، وحاول الوصول للإجابة الصحيحة.</p><button onclick="startDaily()">ابدأ التحدي العشوائي ←</button></div></div><div class="progress-panel"><span class="section-kicker">حصاد رحلتك</span><h3>كل إجابة تصنع فرقًا</h3><div class="progress-ring"><b id="progressPercent">0%</b><small>من الألغاز</small></div><p id="progressCaption">ابدأ أول لغز لتسجل تقدمك.</p></div></div>
+</div></section>
 <section class="screen" id="game"><div class="page-head"><button class="back" onclick="goHome()">← الرئيسية</button><span class="meta" id="gameMeta">اللغز 1</span></div><div class="panel"><div class="meta"><span id="numberLabel">اللغز 1 من 800</span><span id="scoreLabel">النقاط 0</span></div><div class="progress"><i id="progressBar"></i></div><div class="puzzle" id="puzzleText">جارٍ تجهيز اللغز...</div><div class="choices" id="choices"></div><div class="feedback" id="feedback" aria-live="polite"></div><button class="primary next" id="nextBtn" onclick="nextPuzzle()">اللغز التالي ←</button><div class="tools"><button class="tool" id="hintBtn" onclick="showHint()">تلميح</button><button class="tool" id="skipBtn" onclick="skipPuzzle()">تخطي اللغز</button></div></div></section>
 <section class="screen" id="result"><div class="page-head"><button class="back" onclick="goHome()">← الرئيسية</button><span></span></div><div class="panel result"><div class="result-mark">✓</div><h2>أحسنت التفكير!</h2><p id="resultText">تم حفظ تقدمك.</p><button class="primary" onclick="startGame()">واصل حل الألغاز</button></div></section>
 <footer class="foot">ألغاز © تحدي العقل — تقدمك محفوظ على هذا الجهاز</footer>
