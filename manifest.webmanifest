@@ -10,9 +10,9 @@
   "description": "لعبة ألغاز عربية تعمل دون إنترنت وتحفظ تقدمك على جهازك",
   "icons": [
     {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
+      "src": "file_000000001e6092108060a1bac8bf16dc.png",
+      "sizes": "1254x1254",
+      "type": "image/png",
       "purpose": "any maskable"
     }
   ]
