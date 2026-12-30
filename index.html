@@ -209,6 +209,51 @@ body:before{z-index:0;background:linear-gradient(135deg,rgba(3,9,20,.78),rgba(5,
 .world-geography:before{background-image:url('https://images.unsplash.com/photo-1524666041070-9a8763f8a1b5?auto=format&fit=crop&w=800&q=85')}
 .world-famous:before{background-image:url('https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=85')}
 .world-adventure:before{background-image:url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=85')}
+
+/* Fixed-screen home: compact game launcher */
+html,body{height:100%;min-height:100%;overflow:hidden}
+body{background:#071321 url('https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=1600&q=85') center/cover fixed}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(145deg,rgba(3,10,20,.87),rgba(4,13,25,.96))}
+.app{height:100dvh;min-height:0;max-width:760px;margin:auto;padding:9px 12px 10px;display:flex;flex-direction:column;overflow:hidden}
+.top{flex:0 0 48px;min-height:48px;padding:3px 4px 8px;display:flex;align-items:center}
+.top-logo{width:38px;height:38px;object-fit:cover;border-radius:12px;border:1px solid #e4c67e88}
+.brand{gap:9px}.brand h1{font-size:17px;letter-spacing:1px}.brand small{font-size:9px;margin-top:2px}
+.top-action{padding:8px 11px;border-radius:11px;font-size:11px}.sound{width:35px;height:35px;border-radius:11px}
+.screen{flex:1;min-height:0;overflow:hidden}.screen.active{display:flex;flex-direction:column}
+#home{overflow:hidden}
+.home-fixed{height:100%;min-height:0;display:flex;flex-direction:column;gap:9px;padding:5px 0 1px}
+.home-welcome{display:flex;align-items:center;justify-content:space-between;gap:8px;flex:0 0 auto}
+.home-title{display:flex;align-items:center;gap:9px}.home-mark{width:38px;height:38px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(145deg,#f9e7ad,#b47a37);color:#13243a;font-size:24px;font-weight:900;box-shadow:0 5px 18px #d7ad5b33}
+.home-title b{display:block;font-size:17px;color:#fff0ca}.home-title small{display:block;font-size:9px;color:#aebdca;margin-top:3px}
+.home-random{border:1px solid #d9ba7788;border-radius:12px;background:linear-gradient(130deg,#203d51,#0c1b2b);padding:9px 12px;color:#f4d99c;font-size:10px}.home-random b{color:#ffdc8b;margin-right:5px}
+.home-progress{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 11px;border:1px solid #d1ad6a55;border-radius:12px;background:#10243ad9;color:#c7d2dd;font-size:9px}
+.home-progress b{color:#f4d28d}.home-world-heading{display:flex;justify-content:space-between;align-items:center;padding:2px 3px 0}.home-world-heading b{font-size:14px;color:#fff0ce}.home-world-heading small{font-size:9px;color:#aebdca}
+.home-worlds{flex:1;min-height:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,minmax(0,1fr));gap:7px}
+.home-world{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-align:right;gap:3px;min-height:0;padding:7px 11px;border:1px solid #d4b56f77;border-radius:13px;background:#0d2034;color:#fff0d0;box-shadow:0 6px 15px #0005}
+.home-world:before{content:"";position:absolute;inset:0;z-index:-2;background-position:center;background-size:cover;opacity:.48;filter:saturate(.8)}
+.home-world:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,14,26,.32),rgba(5,14,26,.91))}
+.home-world i{position:absolute;left:9px;top:7px;font-style:normal;font-size:8px;color:#e7c67f;letter-spacing:1px}
+.home-world b{font-size:clamp(10px,2.7vw,13px);font-weight:800;line-height:1.4}
+.home-world small{font-size:8px;color:#d0d9e2}
+.home-world:active{transform:scale(.98);border-color:#f6d88f}
+.world-logic:before{background-image:url('https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=600&q=75')}
+.world-observe:before{background-image:url('https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=600&q=75')}
+.world-numbers:before{background-image:url('https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=600&q=75')}
+.world-words:before{background-image:url('https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=600&q=75')}
+.world-knowledge:before{background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=75')}
+.world-science:before{background-image:url('https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=600&q=75')}
+.world-history:before{background-image:url('https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&w=600&q=75')}
+.world-geography:before{background-image:url('https://images.unsplash.com/photo-1524666041070-9a8763f8a1b5?auto=format&fit=crop&w=600&q=75')}
+.world-famous:before{background-image:url('https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=600&q=75')}
+.world-adventure:before{background-image:url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=75')}
+.home-dock{flex:0 0 48px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding-top:2px}
+.home-dock button{display:flex;align-items:center;justify-content:center;gap:7px;border:1px solid #d4b56f77;border-radius:12px;background:linear-gradient(140deg,#19364c,#091827);color:#f2d99d;font-size:10px}
+.home-dock button span{font-size:15px;color:#f3d58e}.home-dock button b{font-size:10px}
+#home~.foot{display:none}
+#stages,#cases,#caseDetail,#shop,#settings,#game,#result{overflow-y:auto;overscroll-behavior:contain;padding-bottom:16px}
+@media(min-width:600px){.home-worlds{grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:10px}.home-world{padding:12px;border-radius:16px}.home-world b{font-size:13px}.home-world small{font-size:9px}.home-world i{font-size:9px}.home-fixed{gap:12px}.home-progress{padding:10px 14px}.home-dock{flex-basis:52px}}
+@media(max-height:650px){.app{padding-top:5px}.top{flex-basis:40px;min-height:40px}.top-logo{width:32px;height:32px}.home-fixed{gap:5px}.home-mark{width:32px;height:32px}.home-worlds{gap:5px}.home-world{padding:4px 8px}.home-world b{font-size:10px}.home-world small{font-size:7px}.home-dock{flex-basis:40px}}
+
 </style>
 </head>
 <body>
@@ -217,34 +262,29 @@ body:before{z-index:0;background:linear-gradient(135deg,rgba(3,9,20,.78),rgba(5,
 <main class="app">
 <header class="top"><div class="brand"><img class="top-logo" src="./file_000000001e6092108060a1bac8bf16dc.png" alt=""><div><h1>الأميرة</h1><small>عالم الألغاز والمغامرات والتحقيق</small></div></div><div class="top-actions"><button class="top-action" onclick="openSettings()" aria-label="الإعدادات">⚙ <span>الإعدادات</span></button><button class="sound" id="sound" aria-label="الصوت" onclick="toggleSound()">♫</button></div></header>
 <section class="screen active" id="home">
-<div class="home-stage"><div class="stage-photo"></div><div class="stage-shade"></div><div class="stage-art" aria-hidden="true"><svg viewBox="0 0 520 520" fill="none"><circle cx="260" cy="260" r="214" stroke="#e7c77d" stroke-opacity=".22" stroke-width="1.5"/><circle cx="260" cy="260" r="174" stroke="#e7c77d" stroke-opacity=".18" stroke-dasharray="5 12"/><path d="M260 74 407 159V330L260 415 113 330V159L260 74Z" fill="url(#g1)" fill-opacity=".16" stroke="#e8c77d" stroke-width="2"/><path d="M260 133 356 188V300L260 355 164 300V188L260 133Z" fill="#10243a" stroke="#e8c77d" stroke-width="2"/><path d="M260 133V244M164 188 260 244 356 188M260 244V355" stroke="#e8c77d" stroke-width="2"/><path d="M260 196c-18 0-32 14-32 32 0 9 4 17 10 23h44c6-6 10-14 10-23 0-18-14-32-32-32Z" fill="#e9c77d"/><path d="M245 260h30M249 273h22" stroke="#e9c77d" stroke-width="5" stroke-linecap="round"/><circle cx="91" cy="260" r="9" fill="#e9c77d"/><circle cx="429" cy="260" r="6" fill="#e9c77d"/><circle cx="260" cy="45" r="5" fill="#e9c77d"/><circle cx="260" cy="445" r="8" fill="#e9c77d"/><defs><linearGradient id="g1" x1="113" y1="74" x2="407" y2="415" gradientUnits="userSpaceOnUse"><stop stop-color="#f6dfa0"/><stop offset="1" stop-color="#9c642c"/></linearGradient></defs></svg><span class="art-label">THINK · SOLVE · DISCOVER</span></div>
- <div class="stage-nav"><div class="wordmark"><b>أَلْغَاز</b><small>عالم التحدي والتفكير</small></div><span class="stage-status">● مغامرتك تبدأ الآن</span></div>
- <div class="stage-copy"><span class="stage-kicker">تحدي العقل · الموسم الأول</span><h2>فكّر أبعد.<br><em>اكتشف أكثر.</em></h2><p>كل لغز حكاية صغيرة، وكل إجابة تفتح لك مستوى جديدًا. اختبر ملاحظتك وذكاءك واكتشف إلى أي مدى يصل تفكيرك.</p><div class="stage-actions"><button class="primary" onclick="startGame()">ابدأ رحلتك ←</button><button class="stage-secondary" onclick="startDaily()">تحدي عشوائي اليوم ✦</button></div></div>
- <div class="stage-bottom"><span>رحلة من التفكير إلى الاكتشاف</span><span><b id="homeQuestionCount">—</b> لغز متاح</span></div></div>
-<div class="home-dashboard">
- <div class="dashboard-heading"><div><span class="section-kicker">مساحتك الخاصة</span><h3>أهلاً بك في رحلتك</h3><p>تقدمك محفوظ على جهازك تلقائيًا.</p></div><div class="rank-chip" id="rankName">◆ مستكشف جديد</div></div>
- <div class="stats">
-  <div class="stat"><span class="stat-symbol">✓</span><div><b id="solvedStat">0</b><small>ألغاز محلولة</small></div></div>
-  <div class="stat"><span class="stat-symbol">✧</span><div><b id="scoreHome">0</b><small>نقاط الذكاء</small></div></div>
-  <div class="stat"><span class="stat-symbol">◈</span><div><b id="coinsHome">0</b><small>عملات ذهبية</small></div></div>
-  <div class="stat"><span class="stat-symbol">↗</span><div><b id="streakStat">0</b><small>إجابات متتالية</small></div></div>
+ <div class="home-fixed">
+  <div class="home-welcome"><div class="home-title"><span class="home-mark">أ</span><div><b>الأميرة</b><small>عالم الألغاز والتحديات</small></div></div><button class="home-random" onclick="startDaily()">تحدي سريع <b>✦</b></button></div>
+  <div class="home-progress"><span>تقدمك <b id="rankName">مستكشف جديد</b></span><span><b id="solvedStat">0</b> لغز محلول · <b id="coinsHome">0</b> عملة</span></div>
+  <div class="home-world-heading"><b>اختار عالمك</b><small>10 عوالم · مراحل متجددة</small></div>
+  <div class="home-worlds">
+   <button class="home-world world-logic" onclick="openStages('logic')"><i>01</i><b>منطق واستنتاج</b><small id="logicCount">ألغاز</small></button>
+   <button class="home-world world-observe" onclick="openStages('observe')"><i>02</i><b>ملاحظة وتركيز</b><small id="observeCount">ألغاز</small></button>
+   <button class="home-world world-numbers" onclick="openStages('numbers')"><i>03</i><b>ذكاء وأرقام</b><small id="numbersCount">ألغاز</small></button>
+   <button class="home-world world-words" onclick="openStages('words')"><i>04</i><b>لغة وربط</b><small id="wordsCount">ألغاز</small></button>
+   <button class="home-world world-knowledge" onclick="openStages('knowledge')"><i>05</i><b>معلومات عامة</b><small id="knowledgeCount">ألغاز</small></button>
+   <button class="home-world world-science" onclick="openStages('science')"><i>06</i><b>علوم واكتشاف</b><small id="scienceCount">ألغاز</small></button>
+   <button class="home-world world-history" onclick="openStages('history')"><i>07</i><b>تاريخ وحضارات</b><small id="historyCount">ألغاز</small></button>
+   <button class="home-world world-geography" onclick="openStages('geography')"><i>08</i><b>جغرافيا العالم</b><small id="geographyCount">ألغاز</small></button>
+   <button class="home-world world-famous" onclick="openStages('famous')"><i>09</i><b>شخصيات وفن</b><small id="famousCount">ألغاز</small></button>
+   <button class="home-world world-adventure" onclick="openStages('adventure')"><i>10</i><b>مغامرات</b><small id="adventureCount">ألغاز</small></button>
+  </div>
+  <nav class="home-dock">
+   <button onclick="showCases()"><span>▤</span><b>القضايا</b></button>
+   <button onclick="openShop()"><span>◇</span><b>المتجر</b></button>
+   <button onclick="openSettings()"><span>⚙</span><b>الإعدادات</b></button>
+  </nav>
  </div>
- <div class="section-heading"><div><span class="section-kicker">اختر مغامرتك</span><h3>عوالم الألغاز</h3><p>أربع طرق مختلفة لاختبار عقلك</p></div><span class="small-muted">ابدأ من أي عالم</span></div>
- <div class="world-grid">
-  <button class="world-card world-logic" onclick="openStages('logic')"><span class="world-top"><b>01</b><span id="logicCount">—</span></span><span class="world-icon">⌘</span><strong>منطق واستنتاج</strong><small>حلّل الأدلة واربط التفاصيل لتصل للحقيقة.</small><span class="world-progress"><i id="logicProgress"></i></span><span class="world-foot">ادخل العالم <b>←</b></span></button>
-  <button class="world-card world-observe" onclick="openStages('observe')"><span class="world-top"><b>02</b><span id="observeCount">—</span></span><span class="world-icon">◉</span><strong>ملاحظة وتركيز</strong><small>اكتشف التفاصيل الصغيرة التي قد تغيّر كل شيء.</small><span class="world-progress"><i id="observeProgress"></i></span><span class="world-foot">ادخل العالم <b>←</b></span></button>
-  <button class="world-card world-numbers" onclick="openStages('numbers')"><span class="world-top"><b>03</b><span id="numbersCount">—</span></span><span class="world-icon">∑</span><strong>ذكاء وأرقام</strong><small>أنماط ومسائل تحتاج إلى عقل حاضر.</small><span class="world-progress"><i id="numbersProgress"></i></span><span class="world-foot">ادخل العالم <b>←</b></span></button>
-  <button class="world-card world-words" onclick="openStages('words')"><span class="world-top"><b>04</b><span id="wordsCount">—</span></span><span class="world-icon">文</span><strong>لغة وربط</strong><small>معاني وعلاقات وأفكار تختبر سرعة البديهة.</small><span class="world-progress"><i id="wordsProgress"></i></span><span class="world-foot">ادخل العالم <b>←</b></span></button>
- </div>
-
-  <button class="world-card world-knowledge" onclick="openStages('knowledge')"><span class="world-top"><b>05</b><span id="knowledgeCount">—</span></span><span class="world-icon">◎</span><strong>معلومات عامة</strong><small>اختبر ثقافتك ومعلوماتك في مجالات متنوعة.</small><span class="world-progress"><i id="knowledgeProgress"></i></span><span class="world-foot">ادخل العالم <b>←</b></span></button>
-  <button class="world-card world-science" onclick="openStages('science')"><span class="world-top"><b>06</b><span id="scienceCount">—</span></span><span class="world-icon">⚛</span><strong>علوم واكتشاف</strong><small>أسئلة في الطبيعة والعلوم والتجارب.</small><span class="world-progress"><i id="scienceProgress"></i></span><span class="world-foot">ادخل العالم <b>←</b></span></button>
-  <button class="world-card world-history" onclick="openStages('history')"><span class="world-top"><b>07</b><span id="historyCount">—</span></span><span class="world-icon">⌂</span><strong>تاريخ وحضارات</strong><small>رحلة بين العصور والأحداث والحضارات.</small><span class="world-progress"><i id="historyProgress"></i></span><span class="world-foot">ادخل العالم <b>←</b></span></button>
-  <button class="world-card world-geography" onclick="openStages('geography')"><span class="world-top"><b>08</b><span id="geographyCount">—</span></span><span class="world-icon">◉</span><strong>جغرافيا العالم</strong><small>اكتشف الدول والأنهار والمحيطات.</small><span class="world-progress"><i id="geographyProgress"></i></span><span class="world-foot">ادخل العالم <b>←</b></span></button>
-  <button class="world-card world-famous" onclick="openStages('famous')"><span class="world-top"><b>09</b><span id="famousCount">—</span></span><span class="world-icon">✦</span><strong>شخصيات وفن</strong><small>شخصيات مؤثرة وفنانين وأعمال مشهورة.</small><span class="world-progress"><i id="famousProgress"></i></span><span class="world-foot">ادخل العالم <b>←</b></span></button>
-  <button class="world-card world-adventure" onclick="openStages('adventure')"><span class="world-top"><b>10</b><span id="adventureCount">—</span></span><span class="world-icon">⌖</span><strong>مغامرات وتحديات</strong><small>مواقف واختيارات وتحديات متتابعة.</small><span class="world-progress"><i id="adventureProgress"></i></span><span class="world-foot">ادخل العالم <b>←</b></span></button>
- <div class="home-lower"><div class="daily-panel"><div class="daily-copy"><span class="section-kicker">فرصة جديدة كل مرة</span><h3>هل أنت مستعد للتحدي؟</h3><p>اختبر نفسك بسؤال عشوائي من جميع العوالم، وحاول الوصول للإجابة الصحيحة.</p><button onclick="startDaily()">ابدأ التحدي العشوائي ←</button></div></div><div class="progress-panel"><span class="section-kicker">حصاد رحلتك</span><h3>كل إجابة تصنع فرقًا</h3><div class="progress-ring"><b id="progressPercent">0%</b><small>من الألغاز</small></div><p id="progressCaption">ابدأ أول لغز لتسجل تقدمك.</p></div></div>
-</div><div class="utility-grid" id="quickTools"><button class="utility-card" onclick="showCases()"><b>القضايا الغامضة</b><small>اجمع الأدلة واختر الاستنتاج.</small></button><button class="utility-card" onclick="openShop()"><b>متجر الجوائز</b><small>تلميحات ومساعدات بالعملات.</small></button><button class="utility-card" onclick="openSettings()"><b>الإعدادات والتخزين</b><small>إدارة بياناتك وإعادة البداية.</small></button></div></section>
+</section>
 
 <section class="screen" id="stages"><div class="page-head"><button class="back" onclick="goHome()">← الرئيسية</button><h2 id="stagesTitle">مراحل العالم</h2></div><div class="panel"><p id="stagesInfo">اختر المرحلة المتاحة.</p><div class="stage-grid" id="stageGrid"></div></div></section>
 <section class="screen" id="cases"><div class="page-head"><button class="back" onclick="goHome()">← الرئيسية</button><h2>ملفات القضايا</h2></div><div id="caseList"></div></section><section class="screen" id="caseDetail"><div class="page-head"><button class="back" onclick="showCases()">← ملفات القضايا</button><h2 id="caseDetailTitle">ملف القضية</h2></div><div id="caseDetailBody"></div></section>
