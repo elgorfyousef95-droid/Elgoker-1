@@ -315,6 +315,15 @@ body:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradi
 .toast{bottom:calc(18px + env(safe-area-inset-bottom));padding:13px 19px;border:1px solid #e6c77d;background:linear-gradient(135deg,#172d43,#0b1728);color:#fff0ca;border-radius:16px;box-shadow:0 12px 36px #0009;text-align:center;animation:toastIn .2s ease-out}
 @keyframes toastIn{from{opacity:0;transform:translate(-50%,12px)}to{opacity:1;transform:translate(-50%,0)}}
 .setting-row:has(#confirmSetting){display:none}
+
+/* Premium 130-level adventure map */
+.adventure-home{min-height:calc(100vh - 35px);display:flex;flex-direction:column;overflow:hidden;border:1px solid #d9b86d88;border-radius:28px;background:linear-gradient(180deg,#092b42e8,#061321f7),url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=85') center/cover;box-shadow:0 24px 70px #0009}
+.map-top{display:flex;align-items:center;gap:11px;padding:15px 16px;background:#071625d9;border-bottom:1px solid #d9bb7444}.map-brand{display:flex;align-items:center;gap:10px;margin-left:auto}.map-brand>span{width:44px;height:44px;display:grid;place-items:center;border-radius:15px;background:linear-gradient(145deg,#fff0ba,#b77a32);color:#14263a;font-size:27px;font-weight:900;box-shadow:0 5px 20px #d8b66d44}.map-brand b{display:block;font-size:20px;color:#ffedc3}.map-brand small{display:block;color:#b9c7d5;font-size:10px;margin-top:3px}.map-wallet{padding:9px 13px;border-radius:13px;border:1px solid #d8b76b66;background:#132b3e;color:#f4d58f;font-weight:bold;font-size:13px}.map-sound,.map-settings{width:39px;height:39px;border-radius:12px;border:1px solid #c4a36366;background:#132a40;color:#f5d895;font-size:19px}
+.map-intro{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px 12px}.map-intro b{display:block;font-size:18px;color:#ffedc3}.map-intro small{display:block;color:#aebdcb;font-size:10px;margin-top:5px}.map-intro button{border:1px solid #e9ca7b;border-radius:12px;padding:10px 14px;background:linear-gradient(120deg,#f8e5ad,#bf8739);color:#13243a;font-weight:bold;font-size:11px;white-space:nowrap}
+.adventure-map{position:relative;flex:1;min-height:430px;max-height:calc(100vh - 190px);overflow-y:auto;overscroll-behavior:contain;margin:0 10px 10px;border:1px solid #d5b56c55;border-radius:20px;background:radial-gradient(ellipse at 50% 10%,#246a7b,#12506b 50%,#092b42);scrollbar-width:thin;scrollbar-color:#d2ae68 #092b42}.map-scenery{position:absolute;inset:0;opacity:.6;background-image:radial-gradient(ellipse at 18% 12%,#d4b56a22 0 10%,transparent 30%),radial-gradient(ellipse at 78% 32%,#d4b56a20 0 12%,transparent 32%),url('https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=1200&q=80');background-size:cover;background-position:center}
+.map-levels{position:relative;z-index:2;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:15px 5px;padding:20px 10px 40px;align-items:center}.map-level{display:flex;flex-direction:column;align-items:center;gap:5px;min-width:0}.map-level:nth-child(10n+2),.map-level:nth-child(10n+7){transform:translateY(19px)}.map-level:nth-child(10n+4),.map-level:nth-child(10n+9){transform:translateY(27px)}.map-node{width:48px;height:48px;border-radius:50%;border:3px solid #ffffffb0;color:#fff;font-size:14px;font-weight:900;text-shadow:0 2px 2px #0007;box-shadow:0 5px 0 #0005,0 8px 15px #0006,inset 0 2px 4px #fff7;background:linear-gradient(145deg,#49d6ae,#087d76)}.map-node.current{background:linear-gradient(145deg,#fff1a8,#c28b30);color:#382a13;box-shadow:0 0 0 5px #f6d77c33,0 5px 0 #80551e,0 9px 20px #0008,inset 0 2px 4px #fff9;animation:mapPulse 2.3s infinite}.map-node.done{background:linear-gradient(145deg,#72e3a5,#18834d)}.map-node.locked{background:linear-gradient(145deg,#66748c,#29384c);opacity:.75;filter:saturate(.5)}.map-node-label{font-size:9px;color:#e9e3d1;text-shadow:0 1px 3px #000;white-space:nowrap}@keyframes mapPulse{50%{transform:translateY(-3px);filter:brightness(1.13)}}
+.map-dock{display:flex;justify-content:space-around;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid #d9bb7444;background:#071625ee}.map-dock button{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;border:1px solid #d5b46d44;border-radius:13px;padding:8px 5px;background:#11283a;color:#f1d69a}.map-dock button span{font-size:19px}.map-dock button b{font-size:10px}
+@media(max-width:520px){.map-levels{grid-template-columns:repeat(4,minmax(0,1fr));gap:13px 4px;padding-inline:6px}.map-node{width:43px;height:43px;font-size:13px}.map-node-label{font-size:8px}.adventure-map{max-height:calc(100vh - 180px);min-height:390px}.map-intro{padding:12px 13px}}
 </style>
 </head>
 <body>
@@ -329,7 +338,7 @@ body:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradi
    <div class="map-wallet"><b id="coinsHome">0</b> ◈</div>
    <button class="sound map-sound" id="sound" aria-label="الصوت" onclick="toggleSound()">♫</button><button class="map-settings" onclick="openSettings()" aria-label="الإعدادات">⚙</button>
   </header>
-  <div class="map-intro"><div><b>خريطة المغامرة</b><small><span id="solvedStat">0</span> مرحلة مكتملة · <span id="mapTotal">128</span> مرحلة</small></div><button onclick="startDaily()">تحدي سريع ✦</button></div>
+  <div class="map-intro"><div><b>خريطة المغامرة</b><small><span id="solvedStat">0</span> مرحلة مكتملة · <span id="mapTotal">130</span> مرحلة</small></div><button onclick="startDaily()">تحدي سريع ✦</button></div>
   <div class="adventure-map" id="adventureMap"><div class="map-scenery"></div><div class="map-route" id="mapRoute"></div><div class="map-levels" id="mapLevels"></div></div>
   <nav class="map-dock"><button onclick="showCases()"><span>▤</span><b>القضايا</b></button><button onclick="openShop()"><span>◇</span><b>المتجر</b></button><button onclick="openSettings()"><span>⚙</span><b>الإعدادات</b></button></nav>
  </div>
@@ -377,6 +386,106 @@ body:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradi
 <script src="levels/level-028.js"></script>
 <script src="levels/level-029.js"></script>
 <script src="levels/level-030.js"></script>
+<script src="levels/level-031.js"></script>
+<script src="levels/level-032.js"></script>
+<script src="levels/level-033.js"></script>
+<script src="levels/level-034.js"></script>
+<script src="levels/level-035.js"></script>
+<script src="levels/level-036.js"></script>
+<script src="levels/level-037.js"></script>
+<script src="levels/level-038.js"></script>
+<script src="levels/level-039.js"></script>
+<script src="levels/level-040.js"></script>
+<script src="levels/level-041.js"></script>
+<script src="levels/level-042.js"></script>
+<script src="levels/level-043.js"></script>
+<script src="levels/level-044.js"></script>
+<script src="levels/level-045.js"></script>
+<script src="levels/level-046.js"></script>
+<script src="levels/level-047.js"></script>
+<script src="levels/level-048.js"></script>
+<script src="levels/level-049.js"></script>
+<script src="levels/level-050.js"></script>
+<script src="levels/level-051.js"></script>
+<script src="levels/level-052.js"></script>
+<script src="levels/level-053.js"></script>
+<script src="levels/level-054.js"></script>
+<script src="levels/level-055.js"></script>
+<script src="levels/level-056.js"></script>
+<script src="levels/level-057.js"></script>
+<script src="levels/level-058.js"></script>
+<script src="levels/level-059.js"></script>
+<script src="levels/level-060.js"></script>
+<script src="levels/level-061.js"></script>
+<script src="levels/level-062.js"></script>
+<script src="levels/level-063.js"></script>
+<script src="levels/level-064.js"></script>
+<script src="levels/level-065.js"></script>
+<script src="levels/level-066.js"></script>
+<script src="levels/level-067.js"></script>
+<script src="levels/level-068.js"></script>
+<script src="levels/level-069.js"></script>
+<script src="levels/level-070.js"></script>
+<script src="levels/level-071.js"></script>
+<script src="levels/level-072.js"></script>
+<script src="levels/level-073.js"></script>
+<script src="levels/level-074.js"></script>
+<script src="levels/level-075.js"></script>
+<script src="levels/level-076.js"></script>
+<script src="levels/level-077.js"></script>
+<script src="levels/level-078.js"></script>
+<script src="levels/level-079.js"></script>
+<script src="levels/level-080.js"></script>
+<script src="levels/level-081.js"></script>
+<script src="levels/level-082.js"></script>
+<script src="levels/level-083.js"></script>
+<script src="levels/level-084.js"></script>
+<script src="levels/level-085.js"></script>
+<script src="levels/level-086.js"></script>
+<script src="levels/level-087.js"></script>
+<script src="levels/level-088.js"></script>
+<script src="levels/level-089.js"></script>
+<script src="levels/level-090.js"></script>
+<script src="levels/level-091.js"></script>
+<script src="levels/level-092.js"></script>
+<script src="levels/level-093.js"></script>
+<script src="levels/level-094.js"></script>
+<script src="levels/level-095.js"></script>
+<script src="levels/level-096.js"></script>
+<script src="levels/level-097.js"></script>
+<script src="levels/level-098.js"></script>
+<script src="levels/level-099.js"></script>
+<script src="levels/level-100.js"></script>
+<script src="levels/level-101.js"></script>
+<script src="levels/level-102.js"></script>
+<script src="levels/level-103.js"></script>
+<script src="levels/level-104.js"></script>
+<script src="levels/level-105.js"></script>
+<script src="levels/level-106.js"></script>
+<script src="levels/level-107.js"></script>
+<script src="levels/level-108.js"></script>
+<script src="levels/level-109.js"></script>
+<script src="levels/level-110.js"></script>
+<script src="levels/level-111.js"></script>
+<script src="levels/level-112.js"></script>
+<script src="levels/level-113.js"></script>
+<script src="levels/level-114.js"></script>
+<script src="levels/level-115.js"></script>
+<script src="levels/level-116.js"></script>
+<script src="levels/level-117.js"></script>
+<script src="levels/level-118.js"></script>
+<script src="levels/level-119.js"></script>
+<script src="levels/level-120.js"></script>
+<script src="levels/level-121.js"></script>
+<script src="levels/level-122.js"></script>
+<script src="levels/level-123.js"></script>
+<script src="levels/level-124.js"></script>
+<script src="levels/level-125.js"></script>
+<script src="levels/level-126.js"></script>
+<script src="levels/level-127.js"></script>
+<script src="levels/level-128.js"></script>
+<script src="levels/level-129.js"></script>
+<script src="levels/level-130.js"></script>
 <script src="levels/levels.js"></script>
 <script>
 const $=id=>document.getElementById(id),KEY='alghaz-progress-v1';
@@ -408,11 +517,11 @@ function goBack(){if(historyStack.length>1)historyStack.pop();const id=historySt
 function goHome(){clearTimeout(answerAdvanceTimer);clearInterval(stageTimer);historyStack=['home'];show('home',false);refreshStats();openStages()}
 function toast(s){$('toast').textContent=s;$('toast').style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>$('toast').style.display='none',2300)}
 function shuffle(a){let x=[...a];for(let i=x.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]]}return x}
-function startDaily(){playStage(Math.max(0,Math.min((state.stageDone?.linear||1)-1,(window.PRINCESS_LEVEL_COUNT||10)-1)))}
+function startDaily(){playStage(Math.max(0,Math.min((state.stageDone?.linear||1)-1,(window.PRINCESS_LEVEL_COUNT||130)-1)))}
 function startGame(category){if(!window.PUZZLES||!PUZZLES.length){toast('تعذر تحميل بنك الألغاز. أعد فتح التطبيق بعد اكتمال التحميل.');return}activePool=shuffle(category?PUZZLES.filter(p=>p.category===category):PUZZLES);sessionIndex=0;if(!activePool.length){toast('لا توجد ألغاز في هذا القسم حاليًا');return}historyStack=['home'];show('game');renderPuzzle()}
 function renderPuzzle(){answered=false;current=activePool[sessionIndex];const game=$('game');game.className='screen active level-skin-'+(activeStage%10+1);$('numberLabel').textContent='السؤال '+(sessionIndex+1)+' من '+activePool.length;$('levelCorrect').textContent=stageCorrect+' / 10 صحيح';$('gameMeta').textContent='المرحلة '+(activeStage+1)+' · السؤال '+(sessionIndex+1);$('progressBar').style.width=(sessionIndex/activePool.length*100)+'%';$('puzzleText').textContent=current.q;$('feedback').textContent='اختار الإجابة الأقرب للصواب';$('nextBtn').style.display='none';$('hintBtn').disabled=false;$('skipBtn').disabled=false;$('choices').innerHTML=current.a.map((answer,i)=>'<button class="choice" onclick="choose('+i+')"><span class="letter">'+['أ','ب','ج','د'][i]+'</span>'+answer+'</button>').join('');refreshStats()}
 function choose(i){if(answered)return;answered=true;if(gameOptions.vibration&&navigator.vibrate)navigator.vibrate(28);const correct=i===current.c;const buttons=[...document.querySelectorAll('.choice')];buttons.forEach((b,n)=>{b.disabled=true;if(n===current.c)b.classList.add('correct');if(n===i&&!correct)b.classList.add('wrong')});if(correct){stageCorrect++;$('levelCorrect').textContent=stageCorrect+' / 10 صحيح';state.score+=10;state.coins=(state.coins||0)+5;state.streak++;if(!state.solved.includes(current.id))state.solved.push(current.id);$('feedback').innerHTML='<b class="answer-state good">إجابة صحيحة</b><span class="explain">'+current.explanation+'</span>';playCorrectSound()}else{state.streak=0;$('feedback').innerHTML='<b class="answer-state bad">الإجابة الصحيحة: '+current.a[current.c]+'</b><span class="explain">'+current.explanation+'</span>';playWrongSound()}state.index++;sessionIndex++;save();$('progressBar').style.width=(sessionIndex/activePool.length*100)+'%';$('hintBtn').disabled=true;$('skipBtn').disabled=true;clearTimeout(answerAdvanceTimer);answerAdvanceTimer=setTimeout(()=>{if(sessionIndex>=activePool.length)nextPuzzle();else renderPuzzle()},1050)}
-function nextPuzzle(){if(sessionIndex>=activePool.length){if(activeWorld==='linear'){clearInterval(stageTimer);if(stageCorrect===10){finishStage();winJingle();$('resultText').textContent='★★★ مبروك! أنهيت المرحلة '+(activeStage+1)+' بإجابات صحيحة كاملة. حصلت على '+(10*5)+' عملات وفتحت المرحلة التالية.';$('result').querySelector('.primary').textContent='العودة إلى الخريطة';$('result').querySelector('.primary').onclick=goHome;show('result');return}beep(160);$('resultText').textContent='أنهيت الأسئلة، لكن لديك '+stageCorrect+' إجابات صحيحة من 10. أكمل التحدي من جديد لتحصل على النجوم وتفتح المرحلة التالية.';$('result').querySelector('.primary').textContent='إعادة المرحلة';$('result').querySelector('.primary').onclick=retryStage;show('result');return}if(historyStack.includes('stages'))finishStage();$('resultText').textContent='حللت '+state.solved.length+' لغزًا وجمعت '+state.score+' نقطة و'+(state.coins||0)+' عملة ذهبية. تقدمك محفوظ على جهازك.';show('result');return}renderPuzzle()}
+function nextPuzzle(){if(sessionIndex>=activePool.length){if(activeWorld==='linear'){clearInterval(stageTimer);const passed=stageCorrect>=7;if(passed){finishStage();winJingle();$('result').querySelector('.result-mark').textContent=stageCorrect===10?'★★★':stageCorrect>=9?'★★':'★';$('resultText').textContent='أنهيت المرحلة '+(activeStage+1)+' بنتيجة '+stageCorrect+' من 10. تم فتح المرحلة التالية وحفظ تقدمك.';$('result').querySelector('.primary').textContent=activeStage+1<(window.PRINCESS_LEVEL_COUNT||130)?'ابدأ المرحلة التالية ←':'العودة إلى الخريطة';$('result').querySelector('.primary').onclick=()=>activeStage+1<(window.PRINCESS_LEVEL_COUNT||130)?playStage(activeStage+1):goHome();}else{beep(160);$('result').querySelector('.result-mark').textContent='↻';$('resultText').textContent='نتيجتك '+stageCorrect+' من 10. تحتاج إلى 7 إجابات صحيحة لفتح المرحلة التالية. حاول مرة أخرى.';$('result').querySelector('.primary').textContent='إعادة المرحلة';$('result').querySelector('.primary').onclick=retryStage;}show('result');return}if(historyStack.includes('stages'))finishStage();$('resultText').textContent='حللت '+state.solved.length+' لغزًا وجمعت '+state.score+' نقطة و'+(state.coins||0)+' عملة ذهبية. تقدمك محفوظ على جهازك.';show('result');return}renderPuzzle()}
 function startLevelTimer(){updateLevelTimer();stageTimer=setInterval(()=>{stageTimeLeft--;updateLevelTimer();if(stageTimeLeft<=10&&stageTimeLeft>0)beep(320);if(stageTimeLeft<=0){clearInterval(stageTimer);answered=true;beep(130);$('resultText').textContent='انتهى الوقت قبل إكمال تحدي المرحلة. حاول مرة أخرى وراقب المؤقت.';$('result').querySelector('.primary').textContent='إعادة المرحلة';$('result').querySelector('.primary').onclick=retryStage;show('result')}},1000)}
 function winJingle(){[660,780,990].forEach((f,i)=>setTimeout(()=>beep(f),i*130))}
 function updateLevelTimer(){const el=$('levelTimer'),hud=el?.parentElement;if(el)el.textContent=String(Math.floor(stageTimeLeft/60)).padStart(2,'0')+':'+String(stageTimeLeft%60).padStart(2,'0');if(hud)hud.classList.toggle('urgent',stageTimeLeft<=30)}
@@ -427,7 +536,7 @@ let activeWorld='linear',activeStage=0,stageCorrect=0,stageTimeLeft=180,stageTim
 function worldStages(cat){const list=(window.PUZZLES||[]).filter(p=>p.category===cat);return Array.from({length:Math.ceil(list.length/5)},(_,i)=>list.slice(i*5,(i+1)*5))}
 function openStages(){const total=window.PRINCESS_LEVEL_COUNT||10,done=state.stageDone||{},unlocked=Math.max(1,done.linear||1);$('mapTotal').textContent=total;$('solvedStat').textContent=Math.max(0,unlocked-1);$('mapLevels').innerHTML=Array.from({length:total},(_,i)=>{const open=i<unlocked,passed=i<unlocked-1,cls=passed?'done':open?'current':'locked';return '<div class="map-level"><button class="map-node '+cls+'" '+(open?'onclick="playStage('+i+')"':'disabled')+' aria-label="المرحلة '+(i+1)+'">'+(passed?'✓':i+1)+'</button><span class="map-node-label">'+(passed?'مكتملة':open?'ابدأ المرحلة':'مقفولة')+'</span></div>'}).join('');historyStack=['home'];show('home',false);const map=$('adventureMap');if(map)map.scrollTop=Math.max(0,(unlocked-1)*68-160)}
 function playStage(i){clearTimeout(answerAdvanceTimer);const unlocked=Math.max(1,(state.stageDone||{}).linear||1);const all=(window.PUZZLES||[]).filter(p=>p.level===i+1);if(i>=unlocked||all.length!==10){toast('المرحلة غير متاحة حاليًا');return}activeWorld='linear';activeStage=i;activePool=shuffle(all);sessionIndex=0;stageCorrect=0;stageTimeLeft=180;clearInterval(stageTimer);historyStack=['home'];show('game');renderPuzzle();startLevelTimer();beep(520)}
-function finishStage(){state.stageDone=state.stageDone||{};state.stageDone.linear=Math.max(state.stageDone.linear||1,activeStage+2);save();}
+function finishStage(){state.stageDone=state.stageDone||{};state.stageDone.linear=Math.max(state.stageDone.linear||1,activeStage+2);state.coins=(state.coins||0)+Math.max(10,stageCorrect*3);save();}
 const CASES=[
 {id:'c1',title:'اختفاء المخطوطة',type:'ملف ممتلكات مفقودة',scene:'اختفت مخطوطة نادرة من غرفة أرشيف مغلقة. لم يظهر كسر في الباب، لكن سجل الدخول يوضح أن ثلاثة أشخاص امتلكوا صلاحية الدخول خلال اليوم.',facts:['لا توجد آثار اقتحام على الباب أو النافذة.','سجل الدخول يثبت دخول ثلاثة أشخاص، لكنه لا يثبت ما فعله أي منهم.','ظهر غبار ممسوح حديثًا قرب خزانة جانبية.'],evidence:['صورة للخزانة قبل الواقعة وبعدها.','سجل إلكتروني يحدد أوقات الدخول فقط.','لا توجد بصمات موثقة أو شاهد رأى أخذ المخطوطة.'],prosecution:'قد يكون أحد أصحاب صلاحية الدخول أخفى المخطوطة داخل الخزانة.',defense:'مجرد امتلاك صلاحية الدخول لا يثبت السرقة، والغبار قرينة تحتاج إلى فحص فني وربطها بشخص محدد.',question:'ما التقييم الأقوى للأدلة الحالية؟',choices:['إدانة أول شخص دخل الغرفة','إدانة كل من لديه صلاحية','الأدلة تبرر التحقيق لكنها لا تكفي وحدها للإدانة','اعتبار الواقعة مستحيلة'],answer:2,why:'سجل الدخول يثبت فرصة الوصول لا ارتكاب الفعل. يلزم ربط الدليل المادي بشخص بعينه واستبعاد التفسيرات البديلة.',principle:'التمييز بين الاشتباه والدليل، وعدم اعتبار فرصة ارتكاب الفعل دليلًا كافيًا وحدها.'},
 {id:'c2',title:'رسالة منتصف الليل',type:'بلاغ تهديد إلكتروني',scene:'وصلت رسالة تهديد إلى موظف عبر حساب مجهول. الرسالة تتضمن معلومة داخلية لا يعرفها عادة إلا فريق العمل، لكن عنوان الاتصال الظاهر لا يكشف هوية صاحبه.',facts:['الحساب أُنشئ حديثًا باسم مستعار.','المعلومة الداخلية كانت متاحة لخمسة موظفين.','عنوان الاتصال الظاهر قد يتغير أو يُستخدم عبر وسيط.'],evidence:['نسخة محفوظة من الرسالة مع وقت الاستلام.','قائمة الأشخاص الذين أمكنهم الاطلاع على المعلومة.','لا يوجد تقرير فني يربط الحساب بجهاز محدد.'],prosecution:'قد يكون شخص مطلع على المعلومة قد أنشأ الحساب لإرسال التهديد.',defense:'المعرفة بالمعلومة لا تحصر المرسل في شخص واحد، والاسم المستعار لا يثبت هوية المستخدم.',question:'ما الخطوة الأكثر مهنية قبل نسبة الرسالة لمتهم؟',choices:['اتهام الموظف الذي اختلف مع الضحية','طلب فحص رقمي موثق وربط الحساب بقرائن مستقلة','اعتبار الاسم الظاهر هوية حقيقية','نشر الرسالة على الإنترنت'],answer:1,why:'يلزم حفظ الدليل الرقمي وسلامة مصدره ثم فحصه وربطه بقرائن مستقلة؛ لا تكفي الأسماء المستعارة أو الدوافع المفترضة.',principle:'سلامة الدليل الرقمي وسلسلة حفظه، وعدم الخلط بين الدافع والإثبات.'},
