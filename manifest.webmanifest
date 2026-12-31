@@ -1,13 +1,13 @@
 {
-  "name": "ألغاز | تحدي العقل",
-  "short_name": "ألغاز",
+  "name": "الأميرة | رحلة الألغاز",
+  "short_name": "الأميرة",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#07111e",
   "theme_color": "#0b1b2d",
-  "description": "لعبة ألغاز عربية تعمل دون إنترنت وتحفظ تقدمك على جهازك",
+  "description": "رحلة ألغاز عربية بمراحل وتحديات مؤقتة",
   "icons": [
     {
       "src": "file_000000001e6092108060a1bac8bf16dc.png",
