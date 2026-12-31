@@ -367,26 +367,6 @@ body:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradi
 <script src="levels/level-018.js"></script>
 <script src="levels/level-019.js"></script>
 <script src="levels/level-020.js"></script>
-<script src="levels/level-001.js"></script>
-<script src="levels/level-002.js"></script>
-<script src="levels/level-003.js"></script>
-<script src="levels/level-004.js"></script>
-<script src="levels/level-005.js"></script>
-<script src="levels/level-006.js"></script>
-<script src="levels/level-007.js"></script>
-<script src="levels/level-008.js"></script>
-<script src="levels/level-009.js"></script>
-<script src="levels/level-010.js"></script>
-<script src="levels/level-011.js"></script>
-<script src="levels/level-012.js"></script>
-<script src="levels/level-013.js"></script>
-<script src="levels/level-014.js"></script>
-<script src="levels/level-015.js"></script>
-<script src="levels/level-016.js"></script>
-<script src="levels/level-017.js"></script>
-<script src="levels/level-018.js"></script>
-<script src="levels/level-019.js"></script>
-<script src="levels/level-020.js"></script>
 <script src="levels/level-021.js"></script>
 <script src="levels/level-022.js"></script>
 <script src="levels/level-023.js"></script>
@@ -425,7 +405,7 @@ function refreshStats(){
 }
 function show(id,push=true){if(push&&historyStack[historyStack.length-1]!==id)historyStack.push(id);document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));$(id).classList.add('active');window.scrollTo({top:0,behavior:'instant'})}
 function goBack(){if(historyStack.length>1)historyStack.pop();const id=historyStack[historyStack.length-1]||'home';if(id==='home')clearInterval(stageTimer);document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));$(id).classList.add('active');window.scrollTo(0,0)}
-function goHome(){clearInterval(stageTimer);historyStack=['home'];show('home',false);refreshStats();openStages()}
+function goHome(){clearTimeout(answerAdvanceTimer);clearInterval(stageTimer);historyStack=['home'];show('home',false);refreshStats();openStages()}
 function toast(s){$('toast').textContent=s;$('toast').style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>$('toast').style.display='none',2300)}
 function shuffle(a){let x=[...a];for(let i=x.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]]}return x}
 function startDaily(){playStage(Math.max(0,Math.min((state.stageDone?.linear||1)-1,(window.PRINCESS_LEVEL_COUNT||10)-1)))}
@@ -446,7 +426,7 @@ const WORLD_NAMES={logic:'منطق واستنتاج',observe:'ملاحظة وت�
 let activeWorld='linear',activeStage=0,stageCorrect=0,stageTimeLeft=180,stageTimer=null,answerAdvanceTimer=null;
 function worldStages(cat){const list=(window.PUZZLES||[]).filter(p=>p.category===cat);return Array.from({length:Math.ceil(list.length/5)},(_,i)=>list.slice(i*5,(i+1)*5))}
 function openStages(){const total=window.PRINCESS_LEVEL_COUNT||10,done=state.stageDone||{},unlocked=Math.max(1,done.linear||1);$('mapTotal').textContent=total;$('solvedStat').textContent=Math.max(0,unlocked-1);$('mapLevels').innerHTML=Array.from({length:total},(_,i)=>{const open=i<unlocked,passed=i<unlocked-1,cls=passed?'done':open?'current':'locked';return '<div class="map-level"><button class="map-node '+cls+'" '+(open?'onclick="playStage('+i+')"':'disabled')+' aria-label="المرحلة '+(i+1)+'">'+(passed?'✓':i+1)+'</button><span class="map-node-label">'+(passed?'مكتملة':open?'ابدأ المرحلة':'مقفولة')+'</span></div>'}).join('');historyStack=['home'];show('home',false);const map=$('adventureMap');if(map)map.scrollTop=Math.max(0,(unlocked-1)*68-160)}
-function playStage(i){const unlocked=Math.max(1,(state.stageDone||{}).linear||1);const all=(window.PUZZLES||[]).filter(p=>p.level===i+1);if(i>=unlocked||all.length!==10){toast('المرحلة غير متاحة حاليًا');return}activeWorld='linear';activeStage=i;activePool=shuffle(all);sessionIndex=0;stageCorrect=0;stageTimeLeft=180;clearInterval(stageTimer);historyStack=['home'];show('game');renderPuzzle();startLevelTimer();beep(520)}
+function playStage(i){clearTimeout(answerAdvanceTimer);const unlocked=Math.max(1,(state.stageDone||{}).linear||1);const all=(window.PUZZLES||[]).filter(p=>p.level===i+1);if(i>=unlocked||all.length!==10){toast('المرحلة غير متاحة حاليًا');return}activeWorld='linear';activeStage=i;activePool=shuffle(all);sessionIndex=0;stageCorrect=0;stageTimeLeft=180;clearInterval(stageTimer);historyStack=['home'];show('game');renderPuzzle();startLevelTimer();beep(520)}
 function finishStage(){state.stageDone=state.stageDone||{};state.stageDone.linear=Math.max(state.stageDone.linear||1,activeStage+2);save();}
 const CASES=[
 {id:'c1',title:'اختفاء المخطوطة',type:'ملف ممتلكات مفقودة',scene:'اختفت مخطوطة نادرة من غرفة أرشيف مغلقة. لم يظهر كسر في الباب، لكن سجل الدخول يوضح أن ثلاثة أشخاص امتلكوا صلاحية الدخول خلال اليوم.',facts:['لا توجد آثار اقتحام على الباب أو النافذة.','سجل الدخول يثبت دخول ثلاثة أشخاص، لكنه لا يثبت ما فعله أي منهم.','ظهر غبار ممسوح حديثًا قرب خزانة جانبية.'],evidence:['صورة للخزانة قبل الواقعة وبعدها.','سجل إلكتروني يحدد أوقات الدخول فقط.','لا توجد بصمات موثقة أو شاهد رأى أخذ المخطوطة.'],prosecution:'قد يكون أحد أصحاب صلاحية الدخول أخفى المخطوطة داخل الخزانة.',defense:'مجرد امتلاك صلاحية الدخول لا يثبت السرقة، والغبار قرينة تحتاج إلى فحص فني وربطها بشخص محدد.',question:'ما التقييم الأقوى للأدلة الحالية؟',choices:['إدانة أول شخص دخل الغرفة','إدانة كل من لديه صلاحية','الأدلة تبرر التحقيق لكنها لا تكفي وحدها للإدانة','اعتبار الواقعة مستحيلة'],answer:2,why:'سجل الدخول يثبت فرصة الوصول لا ارتكاب الفعل. يلزم ربط الدليل المادي بشخص بعينه واستبعاد التفسيرات البديلة.',principle:'التمييز بين الاشتباه والدليل، وعدم اعتبار فرصة ارتكاب الفعل دليلًا كافيًا وحدها.'},
