@@ -324,6 +324,54 @@ body:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradi
 .map-levels{position:relative;z-index:2;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:15px 5px;padding:20px 10px 40px;align-items:center}.map-level{display:flex;flex-direction:column;align-items:center;gap:5px;min-width:0}.map-level:nth-child(10n+2),.map-level:nth-child(10n+7){transform:translateY(19px)}.map-level:nth-child(10n+4),.map-level:nth-child(10n+9){transform:translateY(27px)}.map-node{width:48px;height:48px;border-radius:50%;border:3px solid #ffffffb0;color:#fff;font-size:14px;font-weight:900;text-shadow:0 2px 2px #0007;box-shadow:0 5px 0 #0005,0 8px 15px #0006,inset 0 2px 4px #fff7;background:linear-gradient(145deg,#49d6ae,#087d76)}.map-node.current{background:linear-gradient(145deg,#fff1a8,#c28b30);color:#382a13;box-shadow:0 0 0 5px #f6d77c33,0 5px 0 #80551e,0 9px 20px #0008,inset 0 2px 4px #fff9;animation:mapPulse 2.3s infinite}.map-node.done{background:linear-gradient(145deg,#72e3a5,#18834d)}.map-node.locked{background:linear-gradient(145deg,#66748c,#29384c);opacity:.75;filter:saturate(.5)}.map-node-label{font-size:9px;color:#e9e3d1;text-shadow:0 1px 3px #000;white-space:nowrap}@keyframes mapPulse{50%{transform:translateY(-3px);filter:brightness(1.13)}}
 .map-dock{display:flex;justify-content:space-around;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid #d9bb7444;background:#071625ee}.map-dock button{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;border:1px solid #d5b46d44;border-radius:13px;padding:8px 5px;background:#11283a;color:#f1d69a}.map-dock button span{font-size:19px}.map-dock button b{font-size:10px}
 @media(max-width:520px){.map-levels{grid-template-columns:repeat(4,minmax(0,1fr));gap:13px 4px;padding-inline:6px}.map-node{width:43px;height:43px;font-size:13px}.map-node-label{font-size:8px}.adventure-map{max-height:calc(100vh - 180px);min-height:390px}.map-intro{padding:12px 13px}}
+
+/* 2027 premium polish */
+:root{--gold:#f4d58b;--gold2:#bd8740;--night:#06111f;--glass:rgba(8,23,39,.88)}
+html{scroll-behavior:smooth}body{background-color:#06111f}
+.screen.active{animation:screenRise .32s cubic-bezier(.2,.7,.2,1)}
+@keyframes screenRise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.adventure-home{position:relative;min-height:calc(100svh - 28px);padding-bottom:90px;overflow:hidden;border:1px solid #d7b76f55;border-radius:27px;background:radial-gradient(ellipse at 50% -10%,#31506a 0%,#102940 38%,#071524 75%);box-shadow:0 28px 80px #0009}
+.adventure-home:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;background:linear-gradient(135deg,transparent 20%,#f5d88c 20.2%,transparent 20.5%),radial-gradient(circle at 20% 18%,#f7dda0 0 1px,transparent 2px);background-size:auto,31px 31px}
+.map-top{position:relative;z-index:2;padding:18px 22px;border-bottom:1px solid #e2c47744;background:linear-gradient(90deg,#081827e8,#132c42dd);backdrop-filter:blur(12px)}
+.map-brand span{width:44px;height:44px;border-radius:15px;background:linear-gradient(145deg,#ffedbd,#b77b35);color:#17253a;box-shadow:0 7px 24px #d8ae5a44;font-size:26px}
+.map-brand b{font-size:20px;letter-spacing:1px;color:#ffedc3}.map-brand small{color:#aebdca;letter-spacing:.6px}
+.map-wallet{border:1px solid #e4c47777;border-radius:12px;padding:10px 14px;background:#081726;color:#f6d993;box-shadow:inset 0 1px #fff2}
+.map-sound,.map-settings{border:1px solid #d8bb7a66!important;background:#142d43!important;border-radius:12px!important;transition:.2s}
+.map-sound:hover,.map-settings:hover{background:#25445c!important;transform:translateY(-2px)}
+.map-intro{position:relative;z-index:2;padding:24px 22px 15px}
+.map-intro>div b{display:block;font-size:clamp(23px,5vw,31px);color:#fff0ca;margin-bottom:5px}
+.map-intro>div small{color:#bac8d5;font-size:11px}
+.map-intro>button{border:1px solid #f1d48c;border-radius:13px;padding:12px 16px;background:linear-gradient(130deg,#f8e4ad,#c18a43);color:#17263a;font-weight:900;box-shadow:0 8px 22px #d6a84b33}
+.adventure-map{position:relative;z-index:1;margin:0 14px;height:min(55vh,560px);min-height:390px;overflow:auto;border:1px solid #c7a76777;border-radius:22px;background:linear-gradient(180deg,#0b2435c9,#071625ef),url('https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1300&q=85') center/cover;box-shadow:inset 0 0 70px #0008,0 14px 35px #0006;scrollbar-width:thin;scrollbar-color:#bd914f #0b1928}
+.map-scenery{opacity:.55;filter:saturate(.8)}
+.map-route{filter:drop-shadow(0 3px 5px #000b)}
+.map-levels{padding:30px 12px 45px;gap:17px}
+.map-node{width:56px!important;height:56px!important;border-radius:20px!important;border:2px solid #f4d994!important;background:linear-gradient(145deg,#ffe9a8,#b77a36)!important;color:#17263a!important;font-size:18px!important;font-weight:900!important;box-shadow:0 7px 0 #71471e,0 12px 24px #0008!important;transition:transform .18s,filter .18s}
+.map-node.current{background:linear-gradient(145deg,#fff5d1,#e4ae4f)!important;animation:currentPulse 1.8s infinite}
+.map-node.done{background:linear-gradient(145deg,#7ce1bd,#23866d)!important;border-color:#b4f3dc!important;color:#062b27!important}
+.map-node.locked{background:linear-gradient(145deg,#405164,#17283a)!important;border-color:#6d8092!important;color:#a8b7c5!important;box-shadow:0 6px 0 #101c2a!important}
+.map-node:not(:disabled):active{transform:translateY(4px) scale(.96)}
+@keyframes currentPulse{0%,100%{filter:drop-shadow(0 0 0 #e9c87a00)}50%{filter:drop-shadow(0 0 13px #f6d88c)}}
+.map-node-label{font-size:10px!important;color:#f2dfb7!important;text-shadow:0 2px 5px #000}
+.map-dock{position:fixed;z-index:20;bottom:max(10px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(680px,calc(100% - 34px));padding:10px;display:grid;grid-template-columns:repeat(3,1fr);gap:9px;border:1px solid #d8b66d88;border-radius:19px;background:#071827ed;box-shadow:0 12px 40px #000b;backdrop-filter:blur(16px)}
+.map-dock button{min-height:51px;border:1px solid #c9a45a44;border-radius:12px;background:linear-gradient(145deg,#17334a,#0c1d30);color:#f3d89e;display:flex;align-items:center;justify-content:center;gap:9px;transition:.2s}
+.map-dock button:hover{background:#244760;transform:translateY(-2px)}
+.map-dock button span{font-size:18px}.map-dock button b{font-size:12px}
+.page-head{padding:13px 0;border-bottom:1px solid #d4b46c33}
+.panel,.case-card,.utility-card{backdrop-filter:blur(10px)}
+.primary,.continue-button,.tool,.choice,.back{transition:transform .16s,filter .16s,box-shadow .16s}
+.primary:active,.continue-button:active,.tool:active,.choice:active,.back:active{transform:scale(.975)}
+button:focus-visible,input:focus-visible{outline:3px solid #ffe4a1!important;outline-offset:3px}
+.toast{z-index:90;bottom:calc(90px + env(safe-area-inset-bottom));border:1px solid #d8b66d;background:linear-gradient(135deg,#fff0c8,#dfb66e);max-width:min(90vw,460px);text-align:center}
+.confirm-layer{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:22px;background:#020812c9;backdrop-filter:blur(8px);opacity:0;visibility:hidden;transition:.2s}
+.confirm-layer.open{opacity:1;visibility:visible}
+.confirm-box{width:min(100%,420px);padding:25px;border:1px solid #e0c37f;border-radius:23px;background:linear-gradient(145deg,#19354b,#081726);box-shadow:0 24px 80px #000b;text-align:center;transform:translateY(12px);transition:.2s}
+.confirm-layer.open .confirm-box{transform:none}
+.confirm-box h3{margin:0 0 10px;color:#ffe8ae;font-size:21px}.confirm-box p{color:#c7d2de;font-size:13px;line-height:1.9}
+.confirm-actions{display:flex;gap:10px;margin-top:20px}.confirm-actions button{flex:1;padding:12px;border-radius:12px;border:1px solid #d9b970;background:#17334a;color:#f5dfac;font-weight:bold}.confirm-actions .confirm-danger{background:linear-gradient(120deg,#e9c17a,#b87939);color:#142237;border:0}
+@media(max-width:560px){.app{padding:8px 8px 28px}.adventure-home{min-height:calc(100svh - 16px);border-radius:19px}.map-top{padding:14px 13px;gap:8px}.map-brand span{width:39px;height:39px}.map-brand b{font-size:17px}.map-wallet{font-size:12px;padding:8px 10px}.map-intro{padding:19px 14px 12px}.map-intro>button{font-size:11px;padding:10px 11px}.adventure-map{margin:0 8px;min-height:390px;height:55svh}.map-dock{width:calc(100% - 26px);bottom:max(7px,env(safe-area-inset-bottom));padding:7px}.map-dock button{min-height:47px;gap:5px}.map-dock button b{font-size:10px}.map-dock button span{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
 </style>
 </head>
 <body>
@@ -356,7 +404,38 @@ body:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradi
 <section class="screen" id="result"><div class="page-head"><button class="back" onclick="goHome()">← الرئيسية</button><span></span></div><div class="panel result"><div class="result-mark">✓</div><h2>أحسنت التفكير!</h2><p id="resultText">تم حفظ تقدمك.</p><button class="primary" onclick="startGame()">واصل حل الألغاز</button></div></section>
 <footer class="foot">الأميرة © رحلة الألغاز — تقدمك محفوظ على هذا الجهاز</footer>
 </main><div class="toast" id="toast" role="status"></div>
-<script src="levels/level-001.js"></script>
+<script src="levels/level-001.js">
+/* Stability and friendly confirmation layer */
+(function(){
+ const layer=document.createElement('div');
+ layer.className='confirm-layer';layer.id='confirmLayer';
+ layer.innerHTML='<div class="confirm-box" role="dialog" aria-modal="true" aria-labelledby="confirmTitle"><h3 id="confirmTitle">تأكيد العملية</h3><p id="confirmText"></p><div class="confirm-actions"><button type="button" id="confirmCancel">رجوع</button><button type="button" class="confirm-danger" id="confirmAccept">تأكيد</button></div></div>';
+ document.body.appendChild(layer);
+ let resolveConfirm=null;
+ window.appConfirm=(message,title='تأكيد العملية',danger='تأكيد')=>new Promise(resolve=>{
+  resolveConfirm=resolve;document.getElementById('confirmTitle').textContent=title;document.getElementById('confirmText').textContent=message;document.getElementById('confirmAccept').textContent=danger;layer.classList.add('open');document.getElementById('confirmCancel').focus();
+ });
+ const finish=value=>{layer.classList.remove('open');if(resolveConfirm){resolveConfirm(value);resolveConfirm=null}};
+ document.getElementById('confirmCancel').addEventListener('click',()=>finish(false));
+ document.getElementById('confirmAccept').addEventListener('click',()=>finish(true));
+ layer.addEventListener('click',e=>{if(e.target===layer)finish(false)});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&layer.classList.contains('open'))finish(false)});
+ window.resetGame=async function(){
+  if(!await appConfirm('سيتم حذف تقدمك وعملاتك ومخزونك وفتح اللعبة من البداية. لا يمكن التراجع عن ذلك.','إعادة ضبط التقدم','إعادة الضبط'))return;
+  state={index:0,solved:[],score:0,coins:0,streak:0,hints:0,skips:0,stageDone:{},caseDone:[],inventory:{hints:0,skips:0},levelSchemaV2:20};
+  localStorage.setItem(KEY,JSON.stringify(state));refreshStats();toast('بدأت اللعبة من الصفر.');goHome();
+ };
+ window.deleteAllData=async function(){
+  if(!await appConfirm('سيتم حذف التقدم والعملات والإعدادات والملفات المؤقتة من هذا الجهاز.','حذف كل البيانات','حذف نهائي'))return;
+  try{localStorage.removeItem(KEY);localStorage.removeItem(OPTIONS_KEY);if('caches'in window)for(const k of await caches.keys())await caches.delete(k);state={index:0,solved:[],score:0,coins:0,streak:0,hints:0,skips:0,stageDone:{},caseDone:[],inventory:{hints:0,skips:0},levelSchemaV2:20};refreshStats();toast('تم حذف بيانات اللعبة من هذا الجهاز.');goHome()}catch(e){toast('لم يكتمل الحذف. جرّب إعدادات المتصفح.')}
+ };
+ const oldToast=window.toast;
+ window.toast=function(message){oldToast(String(message));};
+ window.addEventListener('error',e=>{if(e.message)console.warn('Game UI error:',e.message)});
+ window.addEventListener('unhandledrejection',e=>{console.warn('Game async error:',e.reason)});
+})();
+
+</script>
 <script src="levels/level-002.js"></script>
 <script src="levels/level-003.js"></script>
 <script src="levels/level-004.js"></script>
